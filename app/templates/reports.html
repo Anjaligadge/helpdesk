@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}Reports · Helpdesk{% endblock %}
+{% block content %}
+{% macro share(value) %}{% if value is none %}-{% else %}{{ "%.1f"|format(value) }}%{% endif %}{% endmacro %}
+<h1>Reports</h1>
+<p class="lead">All tickets so far. {{ r.total }} in total, {{ r.open }} still open.</p>
+
+{% if r.total == 0 %}
+<div class="card center muted">No tickets yet. Submit one from the home page and the numbers will appear here.</div>
+{% else %}
+
+<h2>Volume by language and category</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Language</th>{% for c in r.category_order if r.by_category[c] %}<th>{{ LABELS[c] }}</th>{% endfor %}<th>Total</th></tr></thead>
+  <tbody>
+    {% for l in r.language_order if r.by_language[l] %}
+    <tr>
+      <td>{{ LABELS[l] }}</td>
+      {% for c in r.category_order if r.by_category[c] %}<td>{{ r.matrix[(l, c)] }}</td>{% endfor %}
+      <td><strong>{{ r.by_language[l] }}</strong></td>
+    </tr>
+    {% endfor %}
+    <tr class="total"><td>Total</td>{% for c in r.category_order if r.by_category[c] %}<td>{{ r.by_category[c] }}</td>{% endfor %}<td>{{ r.total }}</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Routing accuracy from agent corrections</h2>
+<p class="muted">Only tickets an agent has handled are counted (a reply, a status change or a correction), because nobody has checked the others. {{ r.accuracy.reviewed }} of {{ r.total }} tickets have been handled.</p>
+{% if r.accuracy.reviewed == 0 %}
+<div class="card center muted">No handled tickets yet. Reply to a ticket or correct one to see accuracy.</div>
+{% else %}
+<div class="table-wrap">
+<table>
+  <thead><tr><th>What the system decided</th><th>Left as it was</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Queue</strong> ({{ r.accuracy.queue_corrections }} rerouted by agents)</td><td><strong>{{ share(r.accuracy.queue) }}</strong></td></tr>
+    <tr><td>Language</td><td>{{ share(r.accuracy.fields.language) }}</td></tr>
+    <tr><td>Category</td><td>{{ share(r.accuracy.fields.category) }}</td></tr>
+    <tr><td>Urgency</td><td>{{ share(r.accuracy.fields.urgency) }}</td></tr>
+  </tbody>
+</table>
+</div>
+{% endif %}
+
+<h2>Response times</h2>
+{% if r.responses.count == 0 %}
+<div class="card center muted">No replies sent yet.</div>
+{% else %}
+<p>{{ r.responses.count }} tickets have a first reply. Average {{ r.responses.average | duration }}, median {{ r.responses.median | duration }}.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Urgency</th><th>Replied</th><th>Average time to first reply</th><th>Target</th></tr></thead>
+  <tbody>
+    {% for u, (n, avg) in r.responses.by_urgency.items() %}
+    <tr><td>{{ LABELS[u] }}</td><td>{{ n }}</td><td>{{ avg | duration }}</td><td>{% if u in r.sla.targets %}{{ r.sla.targets[u] | round(1) | string | replace(".0", "") }} h{% else %}-{% endif %}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+
+<h2>SLA</h2>
+<ul>
+  <li>Replied within target: <strong>{{ share(r.sla.on_time_share) }}</strong> of {{ r.sla.answered }} answered tickets</li>
+  <li>Overdue right now, no reply yet: <strong>{{ r.sla.overdue_now }}</strong></li>
+  <li>Due soon: <strong>{{ r.sla.due_soon }}</strong></li>
+</ul>
+
+<h2>Tickets by status</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr>{% for v in STATUSES %}<th>{{ LABELS[v] }}</th>{% endfor %}</tr></thead>
+  <tbody><tr>{% for v in STATUSES %}<td>{{ r.by_status[v] }}</td>{% endfor %}</tr></tbody>
+</table>
+</div>
+{% endif %}
+{% endblock %}

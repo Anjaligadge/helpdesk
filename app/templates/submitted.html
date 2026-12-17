@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Ticket received · Helpdesk{% endblock %}
+{% block content %}
+<div class="card center">
+  <h1>We have your ticket</h1>
+  <p>Your ticket number is</p>
+  <p class="ticket-number">{{ ticket.number }}</p>
+  <p>Please keep this number if you contact us again about this problem.</p>
+  <p><a href="/">Send another ticket</a></p>
+</div>
+{% endblock %}

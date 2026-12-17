@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/helpdesk.db
+settings.toml
+data/models/
+data/secret.key
+.env

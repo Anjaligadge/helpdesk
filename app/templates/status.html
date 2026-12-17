@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Status · Helpdesk{% endblock %}
+{% block content %}
+<h1>Status</h1>
+<p class="lead">A quick check that the helpdesk is set up the way you expect. Change these in <code>settings.toml</code>.</p>
+<div class="table-wrap">
+<table>
+  <tbody>
+    <tr><th>Tickets stored</th><td>{{ facts.tickets }}</td></tr>
+    <tr><th>Active users</th><td>{{ facts.users }}</td></tr>
+    <tr><th>Agent corrections saved</th><td>{{ facts.corrections }}</td></tr>
+    <tr><th>Routing rules switched on</th><td>{{ facts.rules }}</td></tr>
+    <tr><th>Classifier trained on</th><td>{{ facts.model_trained_on }} tickets</td></tr>
+    <tr><th>Triage below confidence</th><td>{{ (100 * facts.threshold) | round | int }}%</td></tr>
+    <tr><th>Reply drafts</th><td>{% if facts.llm_enabled %}Language model <code>{{ facts.llm_model }}</code> at {{ facts.llm_endpoint }} (templates if it fails){% else %}Templates only (no language model set up){% endif %}</td></tr>
+    <tr><th>JSON import</th><td>{% if facts.import_enabled %}On (needs the import token){% else %}Off: set the import token to turn it on{% endif %}</td></tr>
+    <tr><th>Public form limit</th><td>{{ facts.ticket_limit }} per connection</td></tr>
+    <tr><th>First-reply targets</th><td>{% for u, h in facts.sla_hours.items() %}{{ LABELS[u] }} {{ h | round(1) | string | replace(".0", "") }} h{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+    <tr><th>Time zone</th><td>{{ facts.timezone }}</td></tr>
+  </tbody>
+</table>
+</div>
+{% endblock %}

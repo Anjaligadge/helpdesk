@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Queues · Helpdesk{% endblock %}
+{% block content %}
+<h1>Queues</h1>
+<p class="lead">Open tickets waiting in each queue.</p>
+<div class="grid">
+  {% for q in queues %}
+  <a class="card queue-card" href="/queues/{{ q.id }}">
+    <span class="count">{{ counts.get(q.id, 0) }}</span>
+    <strong>{{ q.name }}</strong>
+    <span class="muted">{{ q.description }}</span>
+    {% if overdue.get(q.id) %}<span class="badge urgent">{{ overdue[q.id] }} overdue</span>{% endif %}
+  </a>
+  {% endfor %}
+</div>
+{% endblock %}

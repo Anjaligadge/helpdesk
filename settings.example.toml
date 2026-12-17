@@ -1,0 +1,40 @@
+# Copy this file to settings.toml and edit it. Every setting is optional.
+# settings.toml is ignored by git because it can contain private server addresses.
+
+[database]
+# url = "sqlite:////absolute/path/to/helpdesk.db"
+
+[routing]
+confidence_threshold = 0.45   # below this, a ticket goes to Triage (0 to 1)
+
+[display]
+timezone = "Asia/Kolkata"
+
+# Hours allowed for the first reply, by urgency. The timer runs on wall-clock hours.
+[sla]
+urgent = 1
+high = 4
+medium = 8
+low = 24
+
+# Reply drafts. With enabled = false, drafts come from built-in templates.
+# Works with any OpenAI-compatible chat endpoint, for example a local Ollama server
+# (https://ollama.com) or a hosted API.
+[llm]
+enabled = false
+base_url = "http://localhost:11434/v1"
+model = "llama3.1"
+# The API key is NOT stored here. Put it in this environment variable instead.
+api_key_env = "HELPDESK_LLM_API_KEY"
+timeout_seconds = 30
+
+# Security. Public form and sign-in limits are per client address (sign-in also per username).
+[security]
+ticket_limit = 5              # public tickets allowed per address ...
+ticket_window_seconds = 600   # ... in this many seconds
+login_limit = 8               # failed sign-ins allowed ...
+login_window_seconds = 900    # ... in this many seconds
+session_hours = 8             # how long a sign-in lasts
+secure_cookies = false        # set true when served over HTTPS
+# The token for /api/import is NOT stored here. Set this environment variable to switch import on.
+import_token_env = "HELPDESK_IMPORT_TOKEN"

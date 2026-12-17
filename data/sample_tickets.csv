@@ -1,0 +1,601 @@
+id,text,language,script,romanised,category,urgency
+1,"Nomoshkar, Apnader company'r naame ekta phishing email peyechi ar ami link e click kore felechi. Ete amader kaj atke jacche, doya kore taratari sahajyo korun.",bn,latin,yes,security_incident,high
+2,"Hello, I get error 500 when I upload a file. Whenever you get a chance is fine.",en,latin,no,technical,low
+3,"File upload karne par error 500 aa raha hai. Koi jaldi nahi hai, jab time mile reply kijiye.",hi,latin,yes,technical,low
+4,"Hello support, I forgot my password and the reset link is not arriving. Please have a look soon.",en,latin,no,account,medium
+5,"Hello, Rs 4999 was deducted from my bank but the order still shows unpaid. This is affecting our work, please help soon.",en,latin,no,billing,high
+6,"hello support, bank theke rs 4999 kete niyeche kintu order e payment baki dekhacche. proti minute amader khoti hocche.",bn,latin,yes,billing,urgent
+7,"Hello, I want to cancel auto-renewal and get a refund. This is not urgent.",en,latin,no,billing,low
+8,amar account e emon lenden dekha jacche ja ami kori ni. doya kore eta ke emergency mone korun.,bn,latin,yes,security_incident,urgent
+9,"Hello support, Amar account e ekta ochena device login kora ache. Eta besh joruri, aajoi dekhun.",bn,latin,yes,security_incident,high
+10,"Hello support, Gato update er por theke page gulo khub dhire cholche. Eta joruri noy.",bn,latin,yes,technical,low
+11,"Hello, Do you offer training for staff? Please reply within a day or two.",en,latin,no,other,medium
+12,"Hello support, I get error 500 when I upload a file. Our customers are waiting, please reply today.",en,latin,no,technical,high
+13,"Hi team, The pages have been very slow since the last update. We are losing money every minute.",en,latin,no,technical,urgent
+14,"Bank se Rs 499 kat gaye lekin order mein payment baaki dikh raha hai. Hamare customers wait kar rahe hain, aaj hi reply kijiye",hi,latin,yes,billing,high
+15,"नमस्ते, क्या आप अपने पार्टनर प्रोग्राम की जानकारी भेज सकते हैं? यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,other,high
+16,Please update the company name on my profile. Please have a look soon.,en,latin,no,account,medium
+17,"नमस्ते, कृपया पिछले महीने के भुगतान का जीएसटी इनवॉइस भेज दें। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,billing,high
+18,"Nomoshkar, Barbar bhul login korar jonno amar account lock hoye geche. Ei saptaher moddhe hoye gele bhalo hoy.",bn,latin,yes,account,medium
+19,"Hi team, My refund of Rs 799 has not arrived yet. This is affecting our work, please help soon.",en,latin,no,billing,high
+20,The pages have been very slow since the last update. I need this sorted this week.,en,latin,no,technical,medium
+21,"Mere account mein koi anjaan device login hai. Hamare customers wait kar rahe hain, aaj hi reply kijiye.",hi,latin,yes,security_incident,high
+22,"Hello support team, Pichle update ke baad pages bahut slow chal rahe hain. Yeh kaafi zaroori hai, aaj hi dekhiye.",hi,latin,yes,technical,high
+23,"Hello support, I got a phishing email that looked like it came from your company and I clicked the link. Our customers are waiting, please reply today.",en,latin,no,security_incident,high
+24,"Hi team, An unknown device is logged in to my account. This is affecting our work, please help soon.",en,latin,no,security_incident,high
+25,Exporting to Excel gives me an empty file. Please reply within a day or two.,en,latin,no,technical,medium
+26,"Hello support, Amader shob file encrypt hoye geche ar bitcoin chaye ekta ransom note esheche. Proti minute amader khoti hocche",bn,latin,yes,security_incident,urgent
+27,"hello support team, pichle update ke baad pages bahut slow chal rahe hain. jaldi dekh lijiye please.",hi,latin,yes,technical,medium
+28,"আমার অ্যাকাউন্টে এমন লেনদেন দেখা যাচ্ছে যা আমি করিনি। এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,security_incident,urgent
+29,"Apnader company'r naame ekta phishing email peyechi ar ami link e click kore felechi. Eta besh joruri, aajoi dekhun.",bn,latin,yes,security_incident,high
+30,"नमस्ते, कृपया मेरी प्रोफ़ाइल में कंपनी का नाम अपडेट कर दें। कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,account,medium
+31,"নমস্কার, ফাইল আপলোড করতে গেলে error 500 আসছে। কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,technical,low
+32,"সাপোর্ট টিমকে নমস্কার, আপনাদের পার্টনার প্রোগ্রামের তথ্য কি পাঠাতে পারবেন? এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,other,urgent
+33,"Hello, Sync between the mobile app and the website has stopped working. This is urgent, please respond immediately!",en,latin,no,technical,urgent
+34,"Nomoshkar, Doya kore gato masher payment er GST invoice pathiye din. Ektu taratari dekhe nien.",bn,latin,yes,billing,medium
+35,"হ্যালো সাপোর্ট, আমি আপনাদের সাপোর্ট টিম সম্পর্কে মতামত জানাতে চাই। এটা বেশ জরুরি, আজই দেখুন।",bn,bengali,no,other,high
+36,"hello support team, kai baar galat login karne se mera account lock ho gaya hai. yeh zaroori nahi hai.",hi,latin,yes,account,low
+37,"Hello support, Amar company'r account e notun user add korte chai. Ei saptaher moddhe hoye gele bhalo hoy",bn,latin,yes,account,medium
+38,"नमस्कार, बैंक से ₹499 कट गए लेकिन ऑर्डर में भुगतान बाकी दिख रहा है। फ़ुर्सत में देख लीजिए।",hi,devanagari,no,billing,low
+39,"नमस्ते, Android ऐप रिपोर्ट पेज खोलते ही बंद हो जाता है। कृपया जल्दी देख लें।",hi,devanagari,no,technical,medium
+40,"Hello support, How can I close my account? Please have a look soon.",en,latin,no,account,medium
+41,"amar mone hocche amar account hack hoyeche, onno shohor theke login dekhacche. doya kore eta ke emergency mone korun",bn,latin,yes,security_incident,urgent
+42,"Hello support team, Main password bhool gaya hoon aur reset link nahi aa raha. Yeh zaroori nahi hai.",hi,latin,yes,account,low
+43,"नमस्कार, मुझे अपनी कंपनी के अकाउंट में नया यूज़र जोड़ना है। फ़ुर्सत में देख लीजिए।",hi,devanagari,no,account,low
+44,"नमस्ते, मुझे अपनी कंपनी के अकाउंट में नया यूज़र जोड़ना है। कृपया जल्दी देख लें।",hi,devanagari,no,account,medium
+45,"Hi team, Please send me the GST invoice for last month's payment. Our customers are waiting, please reply today.",en,latin,no,billing,high
+46,"hello support, doya kore gato masher payment er gst invoice pathiye din. doya kore eta ke emergency mone korun.",bn,latin,yes,billing,urgent
+47,"Hi team, I would like to give feedback about your support team. This is urgent, please respond immediately!",en,latin,no,other,urgent
+48,"mujhe lagta hai mera account hack ho gaya hai, doosre shehar se login dikh rahe hain. yeh bahut urgent hai, turant reply kijiye",hi,latin,yes,security_incident,urgent
+49,গত আপডেটের পর থেকে পেজগুলো খুব ধীর চলছে। এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।,bn,bengali,no,technical,medium
+50,Do you offer training for staff? This is not urgent.,en,latin,no,other,low
+51,"Namaskar, Please apni services ka brochure bhej dijiye. Yeh is hafte tak ho jaye to accha rahega.",hi,latin,yes,other,medium
+52,मेरा ₹4999 का रिफंड अभी तक नहीं आया है। यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।,hi,devanagari,no,billing,medium
+53,"namaste, main password bhool gaya hoon aur reset link nahi aa raha. fursat mein dekh lijiye",hi,latin,yes,account,low
+54,"hello support, ami apnader support team shomporke motamot janate chai. ei saptaher moddhe hoye gele bhalo hoy.",bn,latin,yes,other,medium
+55,"সাপোর্ট টিমকে নমস্কার, কলকাতায় কি আপনাদের অফিস আছে যেখানে আমি যেতে পারি? কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,other,low
+56,"नमस्ते, डैशबोर्ड बस लोड होता रहता है, कोई डेटा नहीं दिखता। हर मिनट हमारा नुकसान हो रहा है।",hi,devanagari,no,technical,urgent
+57,"Hello, All our files are encrypted and there is a ransom note asking for bitcoin. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+58,"Support team ke nomoshkar, Dashboard shudhu load hote thake, kono data dekha jay na. Eta besh joruri, aajoi dekhun",bn,latin,yes,technical,high
+59,"इनवॉइस में ₹1499 दिख रहा है लेकिन मेरा प्लान इससे सस्ता है। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,billing,high
+60,मैं आपकी सपोर्ट टीम के बारे में फ़ीडबैक देना चाहता हूँ। कृपया एक-दो दिन में जवाब दें।,hi,devanagari,no,other,medium
+61,"নমস্কার, দয়া করে আমার প্রোফাইলে কোম্পানির নাম আপডেট করে দিন। এটা জরুরি নয়।",bn,bengali,no,account,low
+62,"Hello support, The invoice shows Rs 4999 but my plan costs less than that. Please treat this as an emergency.",en,latin,no,billing,urgent
+63,"Doya kore amar profile e company'r naam update kore din. Ete amader kaj atke jacche, doya kore taratari sahajyo korun.",bn,latin,yes,account,high
+64,"নমস্কার, আমার অ্যাকাউন্টে এমন লেনদেন দেখা যাচ্ছে যা আমি করিনি। প্রতি মিনিটে আমাদের ক্ষতি হচ্ছে।",bn,bengali,no,security_incident,urgent
+65,"सपोर्ट टीम, नमस्ते, मुझे अपनी कंपनी के अकाउंट में नया यूज़र जोड़ना है। कृपया जल्दी देख लें।",hi,devanagari,no,account,medium
+66,"support team ke nomoshkar, ei mashe amar business subscription er taka duibar kete niyeche. ei saptaher moddhe hoye gele bhalo hoy.",bn,latin,yes,billing,medium
+67,invoice mein rs 499 dikh raha hai lekin mera plan isse sasta hai. please ek-do din mein reply kijiye.,hi,latin,yes,billing,medium
+68,"invoice e rs 999 dekhacche kintu amar plan er cheye sasta. amader grahokra opekkha korchen, aajoi uttor din.",bn,latin,yes,billing,high
+69,"সাপোর্ট টিমকে নমস্কার, আপনাদের পার্টনার প্রোগ্রামের তথ্য কি পাঠাতে পারবেন? এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,other,high
+70,"Hello support team, Mujhe aapki company ke naam se ek phishing email mila aur maine link khol diya. Hamare customers wait kar rahe hain, aaj hi reply kijiye.",hi,latin,yes,security_incident,high
+71,"नमस्ते, मेरे अकाउंट में ऐसे लेन-देन दिख रहे हैं जो मैंने नहीं किए। यह बहुत ज़रूरी है, तुरंत जवाब दीजिए!",hi,devanagari,no,security_incident,urgent
+72,"nomoshkar, gato update er por theke page gulo khub dhire cholche. eta khub joruri, ekhoni uttor din!",bn,latin,yes,technical,urgent
+73,এই মাসে আমার Basic সাবস্ক্রিপশনের টাকা দুইবার কেটে নিয়েছে। একটু তাড়াতাড়ি দেখে নেবেন।,bn,bengali,no,billing,medium
+74,"नमस्कार, फ़ाइल अपलोड करने पर error 500 आ रहा है। कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,technical,low
+75,এই মাসে আমার Business সাবস্ক্রিপশনের টাকা দুইবার কেটে নিয়েছে। এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।,bn,bengali,no,billing,medium
+76,"নমস্কার, আমার কোম্পানির অ্যাকাউন্টে একজন নতুন ইউজার যোগ করতে চাই। একটু তাড়াতাড়ি দেখে নেবেন।",bn,bengali,no,account,medium
+77,"nomoshkar, amader shob file encrypt hoye geche ar bitcoin chaye ekta ransom note esheche. proti minute amader khoti hocche.",bn,latin,yes,security_incident,urgent
+78,"Hello support, What are your working hours on public holidays? No hurry, reply when you have time.",en,latin,no,other,low
+79,"hello support, file upload korte gele error 500 ashche. amader grahokra opekkha korchen, aajoi uttor din",bn,latin,yes,technical,high
+80,"Nomoshkar, Bank theke Rs 2999 kete niyeche kintu order e payment baki dekhacche. Kono tara nei, somoy pele uttor diben.",bn,latin,yes,billing,low
+81,"नमस्ते, मैं अपना अकाउंट कैसे बंद कर सकता हूँ? यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।",hi,devanagari,no,account,medium
+82,"nomoshkar, amar company'r account e notun user add korte chai. ei saptaher moddhe hoye gele bhalo hoy",bn,latin,yes,account,medium
+83,"নমস্কার, মোবাইল অ্যাপ আর ওয়েবসাইটের মধ্যে সিঙ্ক বন্ধ হয়ে গেছে। প্রতি মিনিটে আমাদের ক্ষতি হচ্ছে।",bn,bengali,no,technical,urgent
+84,"नमस्कार, मैं आपकी सपोर्ट टीम के बारे में फ़ीडबैक देना चाहता हूँ। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,other,high
+85,"Hello, The dashboard keeps loading and never shows any data. No hurry, reply when you have time.",en,latin,no,technical,low
+86,"নমস্কার, আমার কোম্পানির অ্যাকাউন্টে একজন নতুন ইউজার যোগ করতে চাই। কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,account,low
+87,"Hello support, My account is locked after too many login attempts. Whenever you get a chance is fine.",en,latin,no,account,low
+88,"नमस्ते, इनवॉइस में ₹1499 दिख रहा है लेकिन मेरा प्लान इससे सस्ता है। कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,billing,medium
+89,"nomoshkar, doya kore amar account er email address bodle din. proti minute amader khoti hocche",bn,latin,yes,account,urgent
+90,"सपोर्ट टीम, नमस्ते, मैं अपना अकाउंट कैसे बंद कर सकता हूँ? कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,account,low
+91,"হ্যালো সাপোর্ট, আমি পাসওয়ার্ড ভুলে গেছি এবং রিসেট লিংক আসছে না। এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।",bn,bengali,no,account,medium
+92,"নমস্কার, ড্যাশবোর্ড শুধু লোড হতেই থাকে, কোনো ডেটা দেখা যায় না। প্রতি মিনিটে আমাদের ক্ষতি হচ্ছে।",bn,bengali,no,technical,urgent
+93,"নমস্কার, ড্যাশবোর্ড শুধু লোড হতেই থাকে, কোনো ডেটা দেখা যায় না। একটু তাড়াতাড়ি দেখে নেবেন।",bn,bengali,no,technical,medium
+94,"सपोर्ट टीम, नमस्ते, Android ऐप रिपोर्ट पेज खोलते ही बंद हो जाता है। कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,technical,medium
+95,"Support team ke nomoshkar, Doya kore apnader seba'r brochure pathiye din. Proti minute amader khoti hocche",bn,latin,yes,other,urgent
+96,"নমস্কার, আমার অ্যাকাউন্টে একটি অচেনা ডিভাইস লগইন করা আছে। এটা বেশ জরুরি, আজই দেখুন।",bn,bengali,no,security_incident,high
+97,"Hello support, Please update the company name on my profile. Whenever you get a chance is fine.",en,latin,no,account,low
+98,"Hello, Do you offer training for staff? Our customers are waiting, please reply today.",en,latin,no,other,high
+99,আপনাদের পার্টনার প্রোগ্রামের তথ্য কি পাঠাতে পারবেন? দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।,bn,bengali,no,other,medium
+100,"Hi team, I got a phishing email that looked like it came from your company and I clicked the link. Our customers are waiting, please reply today.",en,latin,no,security_incident,high
+101,"नमस्कार, एक्सेल में एक्सपोर्ट करने पर खाली फ़ाइल बनती है। यह ज़रूरी नहीं है।",hi,devanagari,no,technical,low
+102,Can you send me details of your partner programme? Please have a look soon.,en,latin,no,other,medium
+103,"The Android app crashes every time I open the reports page. This is affecting our work, please help soon.",en,latin,no,technical,high
+104,Ei mashe amar Pro subscription er taka duibar kete niyeche. Ei saptaher moddhe hoye gele bhalo hoy.,bn,latin,yes,billing,medium
+105,"नमस्कार, फ़ाइल अपलोड करने पर error 500 आ रहा है। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,technical,high
+106,"Support team ke nomoshkar, Kolkata te ki apnader office ache jekhane ami jete pari? Eta besh joruri, aajoi dekhun.",bn,latin,yes,other,high
+107,"Support team ke nomoshkar, Excel e export korle faka file toiri hocche. Kono tara nei, somoy pele uttor diben.",bn,latin,yes,technical,low
+108,My account shows transactions that I did not make. We are losing money every minute.,en,latin,no,security_incident,urgent
+109,"nomoshkar, apnara ki kormider jonno training den? ektu taratari dekhe nien.",bn,latin,yes,other,medium
+110,Do you have an office in Kolkata that I can visit? Whenever you get a chance is fine.,en,latin,no,other,low
+111,मैं अपना अकाउंट कैसे बंद कर सकता हूँ? यह ज़रूरी नहीं है।,hi,devanagari,no,account,low
+112,"hello support, kolkata te ki apnader office ache jekhane ami jete pari? eta besh joruri, aajoi dekhun.",bn,latin,yes,other,high
+113,"Hi team, Please update the company name on my profile. We are losing money every minute.",en,latin,no,account,urgent
+114,"dashboard shudhu load hote thake, kono data dekha jay na. ei saptaher moddhe hoye gele bhalo hoy.",bn,latin,yes,technical,medium
+115,"Hello, I get error 500 when I upload a file. Please have a look soon.",en,latin,no,technical,medium
+116,Doya kore amar profile e company'r naam update kore din. Eta joruri noy.,bn,latin,yes,account,low
+117,"एक्सेल में एक्सपोर्ट करने पर खाली फ़ाइल बनती है। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,technical,high
+118,"Hello, I think my account was hacked, I can see logins from another city. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+119,"Hi team, The invoice shows Rs 2999 but my plan costs less than that. Please have a look soon.",en,latin,no,billing,medium
+120,"Hello support, Ei mashe amar Business subscription er taka duibar kete niyeche. Proti minute amader khoti hocche",bn,latin,yes,billing,urgent
+121,"Namaskar, Please mere account ka email address badal dijiye. Yeh kaafi zaroori hai, aaj hi dekhiye",hi,latin,yes,account,high
+122,"Hello, The pages have been very slow since the last update. This is quite important, please look at it today.",en,latin,no,technical,high
+123,is mahine mere pro subscription ka paisa do baar kat gaya hai. fursat mein dekh lijiye,hi,latin,yes,billing,low
+124,कृपया पिछले महीने के भुगतान का जीएसटी इनवॉइस भेज दें। यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।,hi,devanagari,no,billing,medium
+125,Do you offer training for staff? I need this sorted this week.,en,latin,no,other,medium
+126,"Hello, Please send me a brochure about your services. This is not urgent.",en,latin,no,other,low
+127,"Nomoshkar, Amar company'r account e notun user add korte chai. Kono tara nei, somoy pele uttor diben.",bn,latin,yes,account,low
+128,"Hello support, Can you send me details of your partner programme? This is urgent, please respond immediately!",en,latin,no,other,urgent
+129,"is mahine mere business subscription ka paisa do baar kat gaya hai. yeh kaafi zaroori hai, aaj hi dekhiye.",hi,latin,yes,billing,high
+130,"नमस्ते, मोबाइल ऐप और वेबसाइट के बीच सिंक होना बंद हो गया है। कृपया जल्दी देख लें।",hi,devanagari,no,technical,medium
+131,"मैं अपना अकाउंट कैसे बंद कर सकता हूँ? कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,account,low
+132,"Hello, I forgot my password and the reset link is not arriving. Please have a look soon.",en,latin,no,account,medium
+133,"Windows ऐप रिपोर्ट पेज खोलते ही बंद हो जाता है। यह बहुत ज़रूरी है, तुरंत जवाब दीजिए!",hi,devanagari,no,technical,urgent
+134,"नमस्कार, इनवॉइस में ₹499 दिख रहा है लेकिन मेरा प्लान इससे सस्ता है। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,billing,high
+135,"Hello, Rs 799 was deducted from my bank but the order still shows unpaid. Please reply within a day or two.",en,latin,no,billing,medium
+136,"nomoshkar, amar rs 4999 refund ekhono ashe ni. kono tara nei, somoy pele uttor diben.",bn,latin,yes,billing,low
+137,"নমস্কার, আপনাদের কোম্পানির নামে একটি ফিশিং ইমেল পেয়েছি এবং আমি লিংকে ক্লিক করে ফেলেছি। এটা বেশ জরুরি, আজই দেখুন।",bn,bengali,no,security_incident,high
+138,"Hello support, I want to cancel auto-renewal and get a refund. Please have a look soon.",en,latin,no,billing,medium
+139,"नमस्ते, मुझे आपकी कंपनी के नाम से एक फ़िशिंग ईमेल मिला और मैंने उसका लिंक खोल दिया। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,security_incident,high
+140,"hello support team, chhutti ke din aapke kaam ka time kya rehta hai? jaldi dekh lijiye please",hi,latin,yes,other,medium
+141,Ei mashe amar Business subscription er taka duibar kete niyeche. Doya kore eta ke emergency mone korun.,bn,latin,yes,billing,urgent
+142,"support team ke nomoshkar, mobile app ar website er moddhe sync bondho hoye geche. proti minute amader khoti hocche.",bn,latin,yes,technical,urgent
+143,"An unknown device is logged in to my account. This is affecting our work, please help soon.",en,latin,no,security_incident,high
+144,"Hello, All our files are encrypted and there is a ransom note asking for bitcoin. Please treat this as an emergency.",en,latin,no,security_incident,urgent
+145,"Support team ke nomoshkar, Keu amar onumoti chhara password ar email bodle diyeche. Eta khub joruri, ekhoni uttor din!",bn,latin,yes,security_incident,urgent
+146,"नमस्कार, इनवॉइस में ₹999 दिख रहा है लेकिन मेरा प्लान इससे सस्ता है। कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,billing,low
+147,"सपोर्ट टीम, नमस्ते, मुझे आपकी कंपनी के नाम से एक फ़िशिंग ईमेल मिला और मैंने उसका लिंक खोल दिया। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,security_incident,high
+148,"Hello, My account shows transactions that I did not make. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+149,"Support team ke nomoshkar, Doya kore amar profile e company'r naam update kore din. Eta khub joruri, ekhoni uttor din!",bn,latin,yes,account,urgent
+150,"Hello, I get error 500 when I upload a file. I need this sorted this week.",en,latin,no,technical,medium
+151,"Nomoshkar, Chhutir diney apnader kajer shomoy ki thake? Eta joruri noy.",bn,latin,yes,other,low
+152,"सपोर्ट टीम, नमस्ते, मैं आपकी सपोर्ट टीम के बारे में फ़ीडबैक देना चाहता हूँ। कृपया जल्दी देख लें।",hi,devanagari,no,other,medium
+153,छुट्टियों के दिन आपके काम का समय क्या रहता है? यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।,hi,devanagari,no,other,medium
+154,"নমস্কার, আপনাদের কোম্পানির নামে একটি ফিশিং ইমেল পেয়েছি এবং আমি লিংকে ক্লিক করে ফেলেছি। আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,security_incident,high
+155,"main auto-renewal band karna chahta hoon aur refund chahiye. hamare customers wait kar rahe hain, aaj hi reply kijiye.",hi,latin,yes,billing,high
+156,"नमस्कार, फ़ाइल अपलोड करने पर error 500 आ रहा है। कृपया इसे इमरजेंसी समझें।",hi,devanagari,no,technical,urgent
+157,Can you send me details of your partner programme? We are losing money every minute.,en,latin,no,other,urgent
+158,"Hello, An unknown device is logged in to my account. This is quite important, please look at it today.",en,latin,no,security_incident,high
+159,"hello support, amar mone hocche amar account hack hoyeche, onno shohor theke login dekhacche. proti minute amader khoti hocche.",bn,latin,yes,security_incident,urgent
+160,"hello support team, file upload karne par error 500 aa raha hai. please ise emergency samjhiye.",hi,latin,yes,technical,urgent
+161,"Hi team, What are your working hours on public holidays? This is affecting our work, please help soon.",en,latin,no,other,high
+162,"apnara ki kormider jonno training den? eta besh joruri, aajoi dekhun.",bn,latin,yes,other,high
+163,"Hi team, All our files are encrypted and there is a ransom note asking for bitcoin. Please treat this as an emergency.",en,latin,no,security_incident,urgent
+164,"নমস্কার, এই মাসে আমার Basic সাবস্ক্রিপশনের টাকা দুইবার কেটে নিয়েছে। এটা জরুরি নয়।",bn,bengali,no,billing,low
+165,"Dashboard bas load hota rehta hai, koi data nahi dikhta. Please ise emergency samjhiye.",hi,latin,yes,technical,urgent
+166,"Namaskar, Hamari saari files encrypt ho gayi hain aur bitcoin maangne wala ransom note aaya hai. Please ise emergency samjhiye.",hi,latin,yes,security_incident,urgent
+167,"Hello support, I get error 500 when I upload a file. This is not urgent.",en,latin,no,technical,low
+168,"ইনভয়েসে ₹999 দেখাচ্ছে কিন্তু আমার প্ল্যান এর চেয়ে সস্তা। এটা বেশ জরুরি, আজই দেখুন।",bn,bengali,no,billing,high
+169,"সাপোর্ট টিমকে নমস্কার, ড্যাশবোর্ড শুধু লোড হতেই থাকে, কোনো ডেটা দেখা যায় না। কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,technical,low
+170,"Doya kore apnader seba'r brochure pathiye din. Amader grahokra opekkha korchen, aajoi uttor din.",bn,latin,yes,other,high
+171,"नमस्कार, मेरे अकाउंट में ऐसे लेन-देन दिख रहे हैं जो मैंने नहीं किए। कृपया इसे इमरजेंसी समझें।",hi,devanagari,no,security_incident,urgent
+172,"Hello support, Apnader partner programme er tothyo ki pathate parben? Eta joruri noy.",bn,latin,yes,other,low
+173,I want to add a new user to our company account. Please reply within a day or two.,en,latin,no,account,medium
+174,main password bhool gaya hoon aur reset link nahi aa raha. har minute hamara nuksaan ho raha hai.,hi,latin,yes,account,urgent
+175,"Hi team, I would like to give feedback about your support team. Our customers are waiting, please reply today.",en,latin,no,other,high
+176,"Namaskar, Mujhe lagta hai mera account hack ho gaya hai, doosre shehar se login dikh rahe hain. Har minute hamara nuksaan ho raha hai.",hi,latin,yes,security_incident,urgent
+177,"নমস্কার, আমার কোম্পানির অ্যাকাউন্টে একজন নতুন ইউজার যোগ করতে চাই। সময় হলে দেখে নেবেন।",bn,bengali,no,account,low
+178,"Hi team, I was charged twice for my Pro subscription this month. This is quite important, please look at it today.",en,latin,no,billing,high
+179,क्या कोलकाता में आपका ऑफ़िस है जहाँ मैं आ सकूँ? कृपया जल्दी देख लें।,hi,devanagari,no,other,medium
+180,"হ্যালো সাপোর্ট, কলকাতায় কি আপনাদের অফিস আছে যেখানে আমি যেতে পারি? দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,other,medium
+181,"হ্যালো সাপোর্ট, ফাইল আপলোড করতে গেলে error 500 আসছে। এটা বেশ জরুরি, আজই দেখুন।",bn,bengali,no,technical,high
+182,আমাদের সব ফাইল এনক্রিপ্ট হয়ে গেছে এবং বিটকয়েন চেয়ে একটি র‍্যানসম নোট এসেছে। দয়া করে এটাকে ইমার্জেন্সি মনে করুন।,bn,bengali,no,security_incident,urgent
+183,"Hello support, Apnader partner programme er tothyo ki pathate parben? Amader grahokra opekkha korchen, aajoi uttor din.",bn,latin,yes,other,high
+184,"Hello support, My refund of Rs 4999 has not arrived yet. Please treat this as an emergency.",en,latin,no,billing,urgent
+185,"সাপোর্ট টিমকে নমস্কার, এক্সেলে এক্সপোর্ট করলে ফাঁকা ফাইল তৈরি হচ্ছে। কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,technical,low
+186,"Hi team, My account shows transactions that I did not make. We are losing money every minute.",en,latin,no,security_incident,urgent
+187,"hello support team, kai baar galat login karne se mera account lock ho gaya hai. har minute hamara nuksaan ho raha hai",hi,latin,yes,account,urgent
+188,"Namaskar, Hamari saari files encrypt ho gayi hain aur bitcoin maangne wala ransom note aaya hai. Please ise emergency samjhiye",hi,latin,yes,security_incident,urgent
+189,"hello support, amar account e emon lenden dekha jacche ja ami kori ni. doya kore eta ke emergency mone korun.",bn,latin,yes,security_incident,urgent
+190,"namaste, mera rs 1499 ka refund abhi tak nahi aaya. yeh kaafi zaroori hai, aaj hi dekhiye",hi,latin,yes,billing,high
+191,"Hello support, I forgot my password and the reset link is not arriving. We are losing money every minute.",en,latin,no,account,urgent
+192,"Hi team, I got a phishing email that looked like it came from your company and I clicked the link. This is affecting our work, please help soon.",en,latin,no,security_incident,high
+193,"Hello, Please send me a brochure about your services. This is quite important, please look at it today.",en,latin,no,other,high
+194,"হ্যালো সাপোর্ট, আমি কীভাবে আমার অ্যাকাউন্ট বন্ধ করতে পারি? আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,account,high
+195,"Hi team, I want to cancel auto-renewal and get a refund. Please have a look soon.",en,latin,no,billing,medium
+196,"নমস্কার, দয়া করে আমার প্রোফাইলে কোম্পানির নাম আপডেট করে দিন। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,account,high
+197,"সাপোর্ট টিমকে নমস্কার, আপনাদের কোম্পানির নামে একটি ফিশিং ইমেল পেয়েছি এবং আমি লিংকে ক্লিক করে ফেলেছি। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,security_incident,high
+198,"Hello support team, Main aapki support team ke baare mein feedback dena chahta hoon. Yeh kaafi zaroori hai, aaj hi dekhiye.",hi,latin,yes,other,high
+199,"Hello support, I would like to give feedback about your support team. I need this sorted this week.",en,latin,no,other,medium
+200,"Nomoshkar, Doya kore amar profile e company'r naam update kore din. Kono tara nei, somoy pele uttor diben.",bn,latin,yes,account,low
+201,"nomoshkar, amar account e ekta ochena device login kora ache. amader grahokra opekkha korchen, aajoi uttor din",bn,latin,yes,security_incident,high
+202,"Support team ke nomoshkar, Doya kore amar profile e company'r naam update kore din. Ektu taratari dekhe nien",bn,latin,yes,account,medium
+203,"হ্যালো সাপোর্ট, আমি পাসওয়ার্ড ভুলে গেছি এবং রিসেট লিংক আসছে না। একটু তাড়াতাড়ি দেখে নেবেন।",bn,bengali,no,account,medium
+204,"namaskar, invoice mein rs 1499 dikh raha hai lekin mera plan isse sasta hai. yeh zaroori nahi hai.",hi,latin,yes,billing,low
+205,"नमस्ते, मुझे लगता है मेरा अकाउंट हैक हो गया है, दूसरे शहर से लॉगिन दिख रहे हैं। हर मिनट हमारा नुकसान हो रहा है।",hi,devanagari,no,security_incident,urgent
+206,"নমস্কার, ছুটির দিনে আপনাদের কাজের সময় কী থাকে? এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।",bn,bengali,no,other,medium
+207,"Mobile app ar website er moddhe sync bondho hoye geche. Ete amader kaj atke jacche, doya kore taratari sahajyo korun.",bn,latin,yes,technical,high
+208,"Hello support, Amar company'r account e notun user add korte chai. Proti minute amader khoti hocche.",bn,latin,yes,account,urgent
+209,"সাপোর্ট টিমকে নমস্কার, আমার মনে হচ্ছে আমার অ্যাকাউন্ট হ্যাক হয়েছে, অন্য শহর থেকে লগইন দেখাচ্ছে। এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,security_incident,urgent
+210,"Please send me a brochure about your services. This is affecting our work, please help soon.",en,latin,no,other,high
+211,"সাপোর্ট টিমকে নমস্কার, আপনাদের কোম্পানির নামে একটি ফিশিং ইমেল পেয়েছি এবং আমি লিংকে ক্লিক করে ফেলেছি। এটা বেশ জরুরি, আজই দেখুন।",bn,bengali,no,security_incident,high
+212,"support team ke nomoshkar, apnader company'r naame ekta phishing email peyechi ar ami link e click kore felechi. ete amader kaj atke jacche, doya kore taratari sahajyo korun.",bn,latin,yes,security_incident,high
+213,"namaste, main aapki support team ke baare mein feedback dena chahta hoon. yeh zaroori nahi hai.",hi,latin,yes,other,low
+214,"Hello support team, Please meri profile mein company ka naam update kar dijiye. Har minute hamara nuksaan ho raha hai",hi,latin,yes,account,urgent
+215,मेरे अकाउंट में ऐसे लेन-देन दिख रहे हैं जो मैंने नहीं किए। हर मिनट हमारा नुकसान हो रहा है।,hi,devanagari,no,security_incident,urgent
+216,"Hello support, Keu amar onumoti chhara password ar email bodle diyeche. Doya kore eta ke emergency mone korun.",bn,latin,yes,security_incident,urgent
+217,"नमस्ते, iPhone ऐप रिपोर्ट पेज खोलते ही बंद हो जाता है। कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,technical,low
+218,"please apni services ka brochure bhej dijiye. isse hamara kaam ruk raha hai, please jaldi madad kijiye",hi,latin,yes,other,high
+219,"Hi team, Please send me a brochure about your services. Please treat this as an emergency.",en,latin,no,other,urgent
+220,এক্সেলে এক্সপোর্ট করলে ফাঁকা ফাইল তৈরি হচ্ছে। সময় হলে দেখে নেবেন।,bn,bengali,no,technical,low
+221,"Hello support team, Kisi ne meri permission ke bina password aur email badal diya hai. Har minute hamara nuksaan ho raha hai",hi,latin,yes,security_incident,urgent
+222,"नमस्कार, इनवॉइस में ₹499 दिख रहा है लेकिन मेरा प्लान इससे सस्ता है। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,billing,high
+223,"support team ke nomoshkar, dashboard shudhu load hote thake, kono data dekha jay na. kono tara nei, somoy pele uttor diben.",bn,latin,yes,technical,low
+224,"Hi team, Please change the email address on my account. Please treat this as an emergency.",en,latin,no,account,urgent
+225,"नमस्कार, क्या आप अपने पार्टनर प्रोग्राम की जानकारी भेज सकते हैं? कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,other,low
+226,"Hi team, Please send me a brochure about your services. This is urgent, please respond immediately!",en,latin,no,other,urgent
+227,"सपोर्ट टीम, नमस्ते, इस महीने मेरे Pro सब्सक्रिप्शन का पैसा दो बार कट गया है। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,billing,high
+228,Exporting to Excel gives me an empty file. I need this sorted this week.,en,latin,no,technical,medium
+229,"Hi team, I would like to give feedback about your support team. Please treat this as an emergency.",en,latin,no,other,urgent
+230,"Hello, Sync between the mobile app and the website has stopped working. Please treat this as an emergency.",en,latin,no,technical,urgent
+231,"मुझे आपकी कंपनी के नाम से एक फ़िशिंग ईमेल मिला और मैंने उसका लिंक खोल दिया। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,security_incident,high
+232,"হ্যালো সাপোর্ট, দয়া করে আপনাদের সেবার ব্রোশিওর পাঠিয়ে দিন। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,other,medium
+233,"hello support team, mera rs 499 ka refund abhi tak nahi aaya. jaldi dekh lijiye please.",hi,latin,yes,billing,medium
+234,"Hi team, Exporting to Excel gives me an empty file. This is affecting our work, please help soon.",en,latin,no,technical,high
+235,"नमस्ते, कृपया मेरे अकाउंट का ईमेल पता बदल दें। कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,account,medium
+236,"hello support team, file upload karne par error 500 aa raha hai. fursat mein dekh lijiye.",hi,latin,yes,technical,low
+237,"নমস্কার, দয়া করে গত মাসের পেমেন্টের জিএসটি ইনভয়েস পাঠিয়ে দিন। কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,billing,low
+238,"Namaskar, Kya Kolkata mein aapka office hai jahan main aa sakoon? Fursat mein dekh lijiye.",hi,latin,yes,other,low
+239,"Hi team, How can I close my account? This is not urgent.",en,latin,no,account,low
+240,Sync between the mobile app and the website has stopped working. Whenever you get a chance is fine.,en,latin,no,technical,low
+241,"I think my account was hacked, I can see logins from another city. We are losing money every minute.",en,latin,no,security_incident,urgent
+242,"नमस्ते, कृपया मेरी प्रोफ़ाइल में कंपनी का नाम अपडेट कर दें। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,account,high
+243,"Hello support, The pages have been very slow since the last update. Our customers are waiting, please reply today.",en,latin,no,technical,high
+244,"Hi team, I get error 500 when I upload a file. Please reply within a day or two.",en,latin,no,technical,medium
+245,"nomoshkar, doya kore amar account er email address bodle din. kono tara nei, somoy pele uttor diben",bn,latin,yes,account,low
+246,Can you send me details of your partner programme? I need this sorted this week.,en,latin,no,other,medium
+247,"नमस्ते, कृपया अपनी सेवाओं का ब्रोशर भेज दें। कृपया जल्दी देख लें।",hi,devanagari,no,other,medium
+248,"আপনাদের কোম্পানির নামে একটি ফিশিং ইমেল পেয়েছি এবং আমি লিংকে ক্লিক করে ফেলেছি। এটা বেশ জরুরি, আজই দেখুন।",bn,bengali,no,security_incident,high
+249,"Hello support, Amar mone hocche amar account hack hoyeche, onno shohor theke login dekhacche. Eta khub joruri, ekhoni uttor din!",bn,latin,yes,security_incident,urgent
+250,file upload korte gele error 500 ashche. doya kore ek-dui diner moddhe uttor din.,bn,latin,yes,technical,medium
+251,"Hello support team, Mujhe aapki company ke naam se ek phishing email mila aur maine link khol diya. Isse hamara kaam ruk raha hai, please jaldi madad kijiye.",hi,latin,yes,security_incident,high
+252,I get error 500 when I upload a file. I need this sorted this week.,en,latin,no,technical,medium
+253,"namaste, is mahine mere pro subscription ka paisa do baar kat gaya hai. koi jaldi nahi hai, jab time mile reply kijiye.",hi,latin,yes,billing,low
+254,আমি পাসওয়ার্ড ভুলে গেছি এবং রিসেট লিংক আসছে না। এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।,bn,bengali,no,account,medium
+255,"नमस्ते, मुझे आपकी कंपनी के नाम से एक फ़िशिंग ईमेल मिला और मैंने उसका लिंक खोल दिया। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,security_incident,high
+256,"নমস্কার, আমার অ্যাকাউন্টে একটি অচেনা ডিভাইস লগইন করা আছে। আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,security_incident,high
+257,"Namaskar, Kisi ne meri permission ke bina password aur email badal diya hai. Yeh bahut urgent hai, turant reply kijiye!",hi,latin,yes,security_incident,urgent
+258,"হ্যালো সাপোর্ট, ফাইল আপলোড করতে গেলে error 500 আসছে। আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,technical,high
+259,"I think my account was hacked, I can see logins from another city. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+260,"Hello support, I was charged twice for my Business subscription this month. Our customers are waiting, please reply today.",en,latin,no,billing,high
+261,"Hello, I forgot my password and the reset link is not arriving. No hurry, reply when you have time.",en,latin,no,account,low
+262,मैं पासवर्ड भूल गया हूँ और रीसेट लिंक नहीं आ रहा। हर मिनट हमारा नुकसान हो रहा है।,hi,devanagari,no,account,urgent
+263,"hello support team, hamari saari files encrypt ho gayi hain aur bitcoin maangne wala ransom note aaya hai. yeh bahut urgent hai, turant reply kijiye",hi,latin,yes,security_incident,urgent
+264,"Nomoshkar, File upload korte gele error 500 ashche. Amader grahokra opekkha korchen, aajoi uttor din.",bn,latin,yes,technical,high
+265,"support team ke nomoshkar, chhutir diney apnader kajer shomoy ki thake? ete amader kaj atke jacche, doya kore taratari sahajyo korun.",bn,latin,yes,other,high
+266,bank se rs 2999 kat gaye lekin order mein payment baaki dikh raha hai. please ek-do din mein reply kijiye.,hi,latin,yes,billing,medium
+267,"सपोर्ट टीम, नमस्ते, कृपया अपनी सेवाओं का ब्रोशर भेज दें। कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,other,medium
+268,"नमस्कार, क्या आप स्टाफ़ के लिए ट्रेनिंग देते हैं? कृपया जल्दी देख लें।",hi,devanagari,no,other,medium
+269,"Hello support, I think my account was hacked, I can see logins from another city. Please treat this as an emergency.",en,latin,no,security_incident,urgent
+270,Bank theke Rs 499 kete niyeche kintu order e payment baki dekhacche. Doya kore ek-dui diner moddhe uttor din.,bn,latin,yes,billing,medium
+271,"namaste, excel mein export karne par khali file banti hai. koi jaldi nahi hai, jab time mile reply kijiye.",hi,latin,yes,technical,low
+272,"Hello support, Please update the company name on my profile. Please treat this as an emergency.",en,latin,no,account,urgent
+273,"নমস্কার, আমার অ্যাকাউন্টে এমন লেনদেন দেখা যাচ্ছে যা আমি করিনি। দয়া করে এটাকে ইমার্জেন্সি মনে করুন।",bn,bengali,no,security_incident,urgent
+274,"सपोर्ट टीम, नमस्ते, इस महीने मेरे Basic सब्सक्रिप्शन का पैसा दो बार कट गया है। कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,billing,medium
+275,All our files are encrypted and there is a ransom note asking for bitcoin. We are losing money every minute.,en,latin,no,security_incident,urgent
+276,"হ্যালো সাপোর্ট, ছুটির দিনে আপনাদের কাজের সময় কী থাকে? আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,other,high
+277,"হ্যালো সাপোর্ট, আমার ₹999 রিফান্ড এখনও আসেনি। দয়া করে এটাকে ইমার্জেন্সি মনে করুন।",bn,bengali,no,billing,urgent
+278,"Hello support, Please change the email address on my account. No hurry, reply when you have time.",en,latin,no,account,low
+279,"Hello support, Please change the email address on my account. This is quite important, please look at it today.",en,latin,no,account,high
+280,"Hi team, The Android app crashes every time I open the reports page. Our customers are waiting, please reply today.",en,latin,no,technical,high
+281,"नमस्ते, क्या आप स्टाफ़ के लिए ट्रेनिंग देते हैं? कृपया जल्दी देख लें।",hi,devanagari,no,other,medium
+282,"সাপোর্ট টিমকে নমস্কার, আপনাদের কোম্পানির নামে একটি ফিশিং ইমেল পেয়েছি এবং আমি লিংকে ক্লিক করে ফেলেছি। আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,security_incident,high
+283,"হ্যালো সাপোর্ট, আমি আপনাদের সাপোর্ট টিম সম্পর্কে মতামত জানাতে চাই। এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।",bn,bengali,no,other,medium
+284,"Hello support, I get error 500 when I upload a file. I need this sorted this week.",en,latin,no,technical,medium
+285,"support team ke nomoshkar, dashboard shudhu load hote thake, kono data dekha jay na. ei saptaher moddhe hoye gele bhalo hoy",bn,latin,yes,technical,medium
+286,"Hello, The invoice shows Rs 4999 but my plan costs less than that. Whenever you get a chance is fine.",en,latin,no,billing,low
+287,"Hello, I forgot my password and the reset link is not arriving. Whenever you get a chance is fine.",en,latin,no,account,low
+288,"सपोर्ट टीम, नमस्ते, एक्सेल में एक्सपोर्ट करने पर खाली फ़ाइल बनती है। कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,technical,medium
+289,কেউ আমার অনুমতি ছাড়াই পাসওয়ার্ড আর ইমেল বদলে দিয়েছে। দয়া করে এটাকে ইমার্জেন্সি মনে করুন।,bn,bengali,no,security_incident,urgent
+290,"Hello support, Please send me the GST invoice for last month's payment. This is quite important, please look at it today.",en,latin,no,billing,high
+291,"नमस्कार, मैं अपना अकाउंट कैसे बंद कर सकता हूँ? यह बहुत ज़रूरी है, तुरंत जवाब दीजिए!",hi,devanagari,no,account,urgent
+292,"হ্যালো সাপোর্ট, আমি অটো-রিনিউয়াল বন্ধ করতে চাই এবং রিফান্ড চাই। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,billing,medium
+293,"namaskar, main aapki support team ke baare mein feedback dena chahta hoon. please ek-do din mein reply kijiye.",hi,latin,yes,other,medium
+294,"Hello, I got a phishing email that looked like it came from your company and I clicked the link. This is quite important, please look at it today.",en,latin,no,security_incident,high
+295,"Hi team, An unknown device is logged in to my account. This is quite important, please look at it today.",en,latin,no,security_incident,high
+296,"Hello, The pages have been very slow since the last update. No hurry, reply when you have time.",en,latin,no,technical,low
+297,"হ্যালো সাপোর্ট, দয়া করে গত মাসের পেমেন্টের জিএসটি ইনভয়েস পাঠিয়ে দিন। সময় হলে দেখে নেবেন।",bn,bengali,no,billing,low
+298,"Hello support team, Excel mein export karne par khali file banti hai. Please ek-do din mein reply kijiye",hi,latin,yes,technical,medium
+299,"I get error 500 when I upload a file. This is urgent, please respond immediately!",en,latin,no,technical,urgent
+300,"सपोर्ट टीम, नमस्ते, मुझे लगता है मेरा अकाउंट हैक हो गया है, दूसरे शहर से लॉगिन दिख रहे हैं। हर मिनट हमारा नुकसान हो रहा है।",hi,devanagari,no,security_incident,urgent
+301,আমি আপনাদের সাপোর্ট টিম সম্পর্কে মতামত জানাতে চাই। প্রতি মিনিটে আমাদের ক্ষতি হচ্ছে।,bn,bengali,no,other,urgent
+302,"nomoshkar, iphone app report page khulle i bondho hoye jay. doya kore ek-dui diner moddhe uttor din",bn,latin,yes,technical,medium
+303,"Nomoshkar, Ami kibhabe amar account bondho korte pari? Doya kore ek-dui diner moddhe uttor din.",bn,latin,yes,account,medium
+304,"Hello, Please update the company name on my profile. Whenever you get a chance is fine.",en,latin,no,account,low
+305,"नमस्कार, पिछले अपडेट के बाद पेज बहुत धीमे चल रहे हैं। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,technical,high
+306,"সাপোর্ট টিমকে নমস্কার, ব্যাংক থেকে ₹999 কেটে নিয়েছে কিন্তু অর্ডারে পেমেন্ট বাকি দেখাচ্ছে। এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,billing,urgent
+307,"Hello support, My account shows transactions that I did not make. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+308,"Hello, What are your working hours on public holidays? This is affecting our work, please help soon.",en,latin,no,other,high
+309,"नमस्ते, डैशबोर्ड बस लोड होता रहता है, कोई डेटा नहीं दिखता। यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।",hi,devanagari,no,technical,medium
+310,"hello support, doya kore apnader seba'r brochure pathiye din. kono tara nei, somoy pele uttor diben.",bn,latin,yes,other,low
+311,"Hello support, Do you have an office in Kolkata that I can visit? This is quite important, please look at it today.",en,latin,no,other,high
+312,"নমস্কার, আমি অটো-রিনিউয়াল বন্ধ করতে চাই এবং রিফান্ড চাই। আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,billing,high
+313,"Hi team, My refund of Rs 799 has not arrived yet. This is not urgent.",en,latin,no,billing,low
+314,क्या आप अपने पार्टनर प्रोग्राम की जानकारी भेज सकते हैं? कृपया जल्दी देख लें।,hi,devanagari,no,other,medium
+315,"Namaskar, Pichle mahine ke payment ka GST invoice bhej dijiye. Yeh is hafte tak ho jaye to accha rahega.",hi,latin,yes,billing,medium
+316,"নমস্কার, আপনাদের পার্টনার প্রোগ্রামের তথ্য কি পাঠাতে পারবেন? এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,other,urgent
+317,"হ্যালো সাপোর্ট, আমার অ্যাকাউন্টে একটি অচেনা ডিভাইস লগইন করা আছে। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,security_incident,high
+318,"नमस्कार, मुझे लगता है मेरा अकाउंट हैक हो गया है, दूसरे शहर से लॉगिन दिख रहे हैं। कृपया इसे इमरजेंसी समझें।",hi,devanagari,no,security_incident,urgent
+319,"Hello, Do you offer training for staff? This is quite important, please look at it today.",en,latin,no,other,high
+320,"নমস্কার, আমার অ্যাকাউন্টে একটি অচেনা ডিভাইস লগইন করা আছে। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,security_incident,high
+321,मेरा ₹799 का रिफंड अभी तक नहीं आया है। कृपया इसे इमरजेंसी समझें।,hi,devanagari,no,billing,urgent
+322,"সাপোর্ট টিমকে নমস্কার, দয়া করে আমার প্রোফাইলে কোম্পানির নাম আপডেট করে দিন। এটা জরুরি নয়।",bn,bengali,no,account,low
+323,"namaste, please meri profile mein company ka naam update kar dijiye. fursat mein dekh lijiye.",hi,latin,yes,account,low
+324,"Hello support, Do you offer training for staff? Our customers are waiting, please reply today.",en,latin,no,other,high
+325,"नमस्ते, मेरे अकाउंट में कोई अनजान डिवाइस लॉगिन है। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,security_incident,high
+326,किसी ने मेरी अनुमति के बिना पासवर्ड और ईमेल बदल दिया है। हर मिनट हमारा नुकसान हो रहा है।,hi,devanagari,no,security_incident,urgent
+327,please apni services ka brochure bhej dijiye. fursat mein dekh lijiye.,hi,latin,yes,other,low
+328,"Hi team, I was charged twice for my Pro subscription this month. Please treat this as an emergency.",en,latin,no,billing,urgent
+329,"Hello support, Ami password bhule giyechi ar reset link ashche na. Eta besh joruri, aajoi dekhun.",bn,latin,yes,account,high
+330,"hello support, kolkata te ki apnader office ache jekhane ami jete pari? proti minute amader khoti hocche.",bn,latin,yes,other,urgent
+331,"Hello support, I think my account was hacked, I can see logins from another city. We are losing money every minute.",en,latin,no,security_incident,urgent
+332,"Namaste, Please meri profile mein company ka naam update kar dijiye. Yeh bahut urgent hai, turant reply kijiye",hi,latin,yes,account,urgent
+333,My refund of Rs 799 has not arrived yet. Please treat this as an emergency.,en,latin,no,billing,urgent
+334,"नमस्कार, कृपया पिछले महीने के भुगतान का जीएसटी इनवॉइस भेज दें। फ़ुर्सत में देख लीजिए।",hi,devanagari,no,billing,low
+335,"সাপোর্ট টিমকে নমস্কার, এক্সেলে এক্সপোর্ট করলে ফাঁকা ফাইল তৈরি হচ্ছে। দয়া করে এটাকে ইমার্জেন্সি মনে করুন।",bn,bengali,no,technical,urgent
+336,"নমস্কার, আমার ₹1499 রিফান্ড এখনও আসেনি। সময় হলে দেখে নেবেন।",bn,bengali,no,billing,low
+337,"Nomoshkar, Amar Rs 999 refund ekhono ashe ni. Doya kore ek-dui diner moddhe uttor din",bn,latin,yes,billing,medium
+338,"Hi team, My account is locked after too many login attempts. Please have a look soon.",en,latin,no,account,medium
+339,"নমস্কার, দয়া করে গত মাসের পেমেন্টের জিএসটি ইনভয়েস পাঠিয়ে দিন। সময় হলে দেখে নেবেন।",bn,bengali,no,billing,low
+340,"support team ke nomoshkar, barbar bhul login korar jonno amar account lock hoye geche. somoy hole dekhe nien",bn,latin,yes,account,low
+341,"Support team ke nomoshkar, Amar account e ekta ochena device login kora ache. Amader grahokra opekkha korchen, aajoi uttor din",bn,latin,yes,security_incident,high
+342,"Hi team, I want to add a new user to our company account. Whenever you get a chance is fine.",en,latin,no,account,low
+343,"সাপোর্ট টিমকে নমস্কার, ফাইল আপলোড করতে গেলে error 500 আসছে। এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।",bn,bengali,no,technical,medium
+344,"হ্যালো সাপোর্ট, বারবার ভুল লগইন করায় আমার অ্যাকাউন্ট লক হয়ে গেছে। আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,account,high
+345,"Hello, Someone changed my password and email without my permission. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+346,"नमस्कार, iPhone ऐप रिपोर्ट पेज खोलते ही बंद हो जाता है। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,technical,high
+347,"Hello support, The dashboard keeps loading and never shows any data. Please treat this as an emergency.",en,latin,no,technical,urgent
+348,"Hi team, The pages have been very slow since the last update. This is not urgent.",en,latin,no,technical,low
+349,"support team ke nomoshkar, barbar bhul login korar jonno amar account lock hoye geche. proti minute amader khoti hocche",bn,latin,yes,account,urgent
+350,"Dashboard bas load hota rehta hai, koi data nahi dikhta. Isse hamara kaam ruk raha hai, please jaldi madad kijiye",hi,latin,yes,technical,high
+351,"namaskar, kya aap staff ke liye training dete hain? yeh kaafi zaroori hai, aaj hi dekhiye.",hi,latin,yes,other,high
+352,Please send me the GST invoice for last month's payment. I need this sorted this week.,en,latin,no,billing,medium
+353,Main auto-renewal band karna chahta hoon aur refund chahiye. Yeh zaroori nahi hai.,hi,latin,yes,billing,low
+354,"Hello, Rs 799 was deducted from my bank but the order still shows unpaid. Whenever you get a chance is fine.",en,latin,no,billing,low
+355,"আপনাদের কোম্পানির নামে একটি ফিশিং ইমেল পেয়েছি এবং আমি লিংকে ক্লিক করে ফেলেছি। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,security_incident,high
+356,"Hello support, Ami auto-renewal bondho korte chai ar refund chai. Doya kore eta ke emergency mone korun.",bn,latin,yes,billing,urgent
+357,"Namaskar, Please mere account ka email address badal dijiye. Yeh is hafte tak ho jaye to accha rahega",hi,latin,yes,account,medium
+358,"नमस्कार, कृपया मेरी प्रोफ़ाइल में कंपनी का नाम अपडेट कर दें। फ़ुर्सत में देख लीजिए।",hi,devanagari,no,account,low
+359,"Hello support, Please change the email address on my account. Whenever you get a chance is fine.",en,latin,no,account,low
+360,Rs 799 was deducted from my bank but the order still shows unpaid. Please treat this as an emergency.,en,latin,no,billing,urgent
+361,Kolkata te ki apnader office ache jekhane ami jete pari? Somoy hole dekhe nien,bn,latin,yes,other,low
+362,Hamari saari files encrypt ho gayi hain aur bitcoin maangne wala ransom note aaya hai. Har minute hamara nuksaan ho raha hai.,hi,latin,yes,security_incident,urgent
+363,"Hello, Please send me the GST invoice for last month's payment. Please treat this as an emergency.",en,latin,no,billing,urgent
+364,The pages have been very slow since the last update. Please have a look soon.,en,latin,no,technical,medium
+365,"হ্যালো সাপোর্ট, মোবাইল অ্যাপ আর ওয়েবসাইটের মধ্যে সিঙ্ক বন্ধ হয়ে গেছে। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,technical,medium
+366,"नमस्कार, कृपया मेरे अकाउंट का ईमेल पता बदल दें। कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,account,low
+367,"Hi team, I would like to give feedback about your support team. Whenever you get a chance is fine.",en,latin,no,other,low
+368,"nomoshkar, mobile app ar website er moddhe sync bondho hoye geche. doya kore ek-dui diner moddhe uttor din",bn,latin,yes,technical,medium
+369,"Do you offer training for staff? No hurry, reply when you have time.",en,latin,no,other,low
+370,कृपया अपनी सेवाओं का ब्रोशर भेज दें। यह ज़रूरी नहीं है।,hi,devanagari,no,other,low
+371,"I was charged twice for my Business subscription this month. This is urgent, please respond immediately!",en,latin,no,billing,urgent
+372,"Hello support, Excel e export korle faka file toiri hocche. Ektu taratari dekhe nien.",bn,latin,yes,technical,medium
+373,"Hi team, Please change the email address on my account. Please reply within a day or two.",en,latin,no,account,medium
+374,"सपोर्ट टीम, नमस्ते, क्या कोलकाता में आपका ऑफ़िस है जहाँ मैं आ सकूँ? यह ज़रूरी नहीं है।",hi,devanagari,no,other,low
+375,"Hello support, Gato update er por theke page gulo khub dhire cholche. Amader grahokra opekkha korchen, aajoi uttor din.",bn,latin,yes,technical,high
+376,"सपोर्ट टीम, नमस्ते, मोबाइल ऐप और वेबसाइट के बीच सिंक होना बंद हो गया है। कृपया जल्दी देख लें।",hi,devanagari,no,technical,medium
+377,"Hi team, I think my account was hacked, I can see logins from another city. We are losing money every minute.",en,latin,no,security_incident,urgent
+378,"Hello support, Gato update er por theke page gulo khub dhire cholche. Somoy hole dekhe nien",bn,latin,yes,technical,low
+379,"नमस्कार, कृपया अपनी सेवाओं का ब्रोशर भेज दें। यह ज़रूरी नहीं है।",hi,devanagari,no,other,low
+380,"Hello, The iPhone app crashes every time I open the reports page. We are losing money every minute.",en,latin,no,technical,urgent
+381,"namaskar, hamari saari files encrypt ho gayi hain aur bitcoin maangne wala ransom note aaya hai. yeh bahut urgent hai, turant reply kijiye!",hi,latin,yes,security_incident,urgent
+382,"Sync between the mobile app and the website has stopped working. This is urgent, please respond immediately!",en,latin,no,technical,urgent
+383,"Can you send me details of your partner programme? This is affecting our work, please help soon.",en,latin,no,other,high
+384,"Hello, I was charged twice for my Basic subscription this month. Our customers are waiting, please reply today.",en,latin,no,billing,high
+385,"হ্যালো সাপোর্ট, আমাদের সব ফাইল এনক্রিপ্ট হয়ে গেছে এবং বিটকয়েন চেয়ে একটি র‍্যানসম নোট এসেছে। দয়া করে এটাকে ইমার্জেন্সি মনে করুন।",bn,bengali,no,security_incident,urgent
+386,"Hi team, My refund of Rs 2999 has not arrived yet. We are losing money every minute.",en,latin,no,billing,urgent
+387,"Hello support, All our files are encrypted and there is a ransom note asking for bitcoin. We are losing money every minute.",en,latin,no,security_incident,urgent
+388,"নমস্কার, আমি কীভাবে আমার অ্যাকাউন্ট বন্ধ করতে পারি? এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।",bn,bengali,no,account,medium
+389,"मुझे अपनी कंपनी के अकाउंट में नया यूज़र जोड़ना है। कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,account,low
+390,Android অ্যাপ রিপোর্ট পেজ খুললেই বন্ধ হয়ে যায়। সময় হলে দেখে নেবেন।,bn,bengali,no,technical,low
+391,"Hello, My refund of Rs 999 has not arrived yet. No hurry, reply when you have time.",en,latin,no,billing,low
+392,"নমস্কার, দয়া করে আমার অ্যাকাউন্টের ইমেল ঠিকানা বদলে দিন। এটা জরুরি নয়।",bn,bengali,no,account,low
+393,"मुझे लगता है मेरा अकाउंट हैक हो गया है, दूसरे शहर से लॉगिन दिख रहे हैं। हर मिनट हमारा नुकसान हो रहा है।",hi,devanagari,no,security_incident,urgent
+394,"সাপোর্ট টিমকে নমস্কার, কলকাতায় কি আপনাদের অফিস আছে যেখানে আমি যেতে পারি? একটু তাড়াতাড়ি দেখে নেবেন।",bn,bengali,no,other,medium
+395,Sync between the mobile app and the website has stopped working. Please treat this as an emergency.,en,latin,no,technical,urgent
+396,"Hello support, How can I close my account? I need this sorted this week.",en,latin,no,account,medium
+397,"Hi team, I was charged twice for my Basic subscription this month. Please have a look soon.",en,latin,no,billing,medium
+398,Please meri profile mein company ka naam update kar dijiye. Please ek-do din mein reply kijiye.,hi,latin,yes,account,medium
+399,"Hello support, Rs 999 was deducted from my bank but the order still shows unpaid. No hurry, reply when you have time.",en,latin,no,billing,low
+400,Apnader partner programme er tothyo ki pathate parben? Doya kore ek-dui diner moddhe uttor din.,bn,latin,yes,other,medium
+401,"Namaste, Pichle update ke baad pages bahut slow chal rahe hain. Yeh bahut urgent hai, turant reply kijiye!",hi,latin,yes,technical,urgent
+402,"सपोर्ट टीम, नमस्ते, मुझे अपनी कंपनी के अकाउंट में नया यूज़र जोड़ना है। यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।",hi,devanagari,no,account,medium
+403,"Hi team, Please update the company name on my profile. Please treat this as an emergency.",en,latin,no,account,urgent
+404,Main aapki support team ke baare mein feedback dena chahta hoon. Jaldi dekh lijiye please,hi,latin,yes,other,medium
+405,"নমস্কার, ব্যাংক থেকে ₹4999 কেটে নিয়েছে কিন্তু অর্ডারে পেমেন্ট বাকি দেখাচ্ছে। এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,billing,urgent
+406,"namaskar, please meri profile mein company ka naam update kar dijiye. please ise emergency samjhiye.",hi,latin,yes,account,urgent
+407,"please mere account ka email address badal dijiye. hamare customers wait kar rahe hain, aaj hi reply kijiye.",hi,latin,yes,account,high
+408,"namaskar, pichle update ke baad pages bahut slow chal rahe hain. please ise emergency samjhiye.",hi,latin,yes,technical,urgent
+409,"nomoshkar, doya kore apnader seba'r brochure pathiye din. ektu taratari dekhe nien",bn,latin,yes,other,medium
+410,My refund of Rs 799 has not arrived yet. Whenever you get a chance is fine.,en,latin,no,billing,low
+411,"सपोर्ट टीम, नमस्ते, इस महीने मेरे Business सब्सक्रिप्शन का पैसा दो बार कट गया है। कृपया इसे इमरजेंसी समझें।",hi,devanagari,no,billing,urgent
+412,"I want to add a new user to our company account. Our customers are waiting, please reply today.",en,latin,no,account,high
+413,"सपोर्ट टीम, नमस्ते, इस महीने मेरे Basic सब्सक्रिप्शन का पैसा दो बार कट गया है। फ़ुर्सत में देख लीजिए।",hi,devanagari,no,billing,low
+414,"সাপোর্ট টিমকে নমস্কার, ফাইল আপলোড করতে গেলে error 500 আসছে। প্রতি মিনিটে আমাদের ক্ষতি হচ্ছে।",bn,bengali,no,technical,urgent
+415,"Hi team, My account shows transactions that I did not make. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+416,"Hello, How can I close my account? Please treat this as an emergency.",en,latin,no,account,urgent
+417,"नमस्कार, इस महीने मेरे Basic सब्सक्रिप्शन का पैसा दो बार कट गया है। कृपया इसे इमरजेंसी समझें।",hi,devanagari,no,billing,urgent
+418,"Hello support team, Bank se Rs 1499 kat gaye lekin order mein payment baaki dikh raha hai. Hamare customers wait kar rahe hain, aaj hi reply kijiye.",hi,latin,yes,billing,high
+419,"হ্যালো সাপোর্ট, আমার কোম্পানির অ্যাকাউন্টে একজন নতুন ইউজার যোগ করতে চাই। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,account,medium
+420,"Hello, I got a phishing email that looked like it came from your company and I clicked the link. Our customers are waiting, please reply today.",en,latin,no,security_incident,high
+421,"Hello, Do you offer training for staff? This is urgent, please respond immediately!",en,latin,no,other,urgent
+422,"হ্যালো সাপোর্ট, আমার মনে হচ্ছে আমার অ্যাকাউন্ট হ্যাক হয়েছে, অন্য শহর থেকে লগইন দেখাচ্ছে। এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,security_incident,urgent
+423,"namaskar, mobile app aur website ke beech sync band ho gaya hai. yeh kaafi zaroori hai, aaj hi dekhiye.",hi,latin,yes,technical,high
+424,"Hello, I forgot my password and the reset link is not arriving. This is not urgent.",en,latin,no,account,low
+425,main apna account kaise band kar sakta hoon? har minute hamara nuksaan ho raha hai,hi,latin,yes,account,urgent
+426,"Support team ke nomoshkar, Chhutir diney apnader kajer shomoy ki thake? Doya kore eta ke emergency mone korun",bn,latin,yes,other,urgent
+427,"Hello support, Doya kore amar account er email address bodle din. Ektu taratari dekhe nien.",bn,latin,yes,account,medium
+428,"मेरे अकाउंट में ऐसे लेन-देन दिख रहे हैं जो मैंने नहीं किए। यह बहुत ज़रूरी है, तुरंत जवाब दीजिए!",hi,devanagari,no,security_incident,urgent
+429,"Hello support, I forgot my password and the reset link is not arriving. Please treat this as an emergency.",en,latin,no,account,urgent
+430,"नमस्कार, हमारी सारी फ़ाइलें एन्क्रिप्ट हो गई हैं और बिटकॉइन माँगने वाला रैंसम नोट आया है। यह बहुत ज़रूरी है, तुरंत जवाब दीजिए!",hi,devanagari,no,security_incident,urgent
+431,pichle update ke baad pages bahut slow chal rahe hain. yeh zaroori nahi hai.,hi,latin,yes,technical,low
+432,"Hi team, Sync between the mobile app and the website has stopped working. Please reply within a day or two.",en,latin,no,technical,medium
+433,"Hi team, I was charged twice for my Basic subscription this month. This is urgent, please respond immediately!",en,latin,no,billing,urgent
+434,"Hello support team, Excel mein export karne par khali file banti hai. Yeh bahut urgent hai, turant reply kijiye!",hi,latin,yes,technical,urgent
+435,"An unknown device is logged in to my account. Our customers are waiting, please reply today.",en,latin,no,security_incident,high
+436,"Hi team, I get error 500 when I upload a file. This is not urgent.",en,latin,no,technical,low
+437,"namaskar, mujhe aapki company ke naam se ek phishing email mila aur maine link khol diya. isse hamara kaam ruk raha hai, please jaldi madad kijiye.",hi,latin,yes,security_incident,high
+438,"नमस्ते, क्या कोलकाता में आपका ऑफ़िस है जहाँ मैं आ सकूँ? कृपया एक-दो दिन में जवाब दें।",hi,devanagari,no,other,medium
+439,"nomoshkar, ami auto-renewal bondho korte chai ar refund chai. kono tara nei, somoy pele uttor diben",bn,latin,yes,billing,low
+440,"সাপোর্ট টিমকে নমস্কার, বারবার ভুল লগইন করায় আমার অ্যাকাউন্ট লক হয়ে গেছে। সময় হলে দেখে নেবেন।",bn,bengali,no,account,low
+441,"Hello, Sync between the mobile app and the website has stopped working. Whenever you get a chance is fine.",en,latin,no,technical,low
+442,"सपोर्ट टीम, नमस्ते, क्या आप अपने पार्टनर प्रोग्राम की जानकारी भेज सकते हैं? यह बहुत ज़रूरी है, तुरंत जवाब दीजिए!",hi,devanagari,no,other,urgent
+443,"नमस्ते, एक्सेल में एक्सपोर्ट करने पर खाली फ़ाइल बनती है। कृपया जल्दी देख लें।",hi,devanagari,no,technical,medium
+444,"Hi team, I get error 500 when I upload a file. Please have a look soon.",en,latin,no,technical,medium
+445,"namaskar, bank se rs 2999 kat gaye lekin order mein payment baaki dikh raha hai. fursat mein dekh lijiye.",hi,latin,yes,billing,low
+446,"सपोर्ट टीम, नमस्ते, एक्सेल में एक्सपोर्ट करने पर खाली फ़ाइल बनती है। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,technical,high
+447,"Namaskar, Dashboard bas load hota rehta hai, koi data nahi dikhta. Yeh is hafte tak ho jaye to accha rahega.",hi,latin,yes,technical,medium
+448,দয়া করে আমার প্রোফাইলে কোম্পানির নাম আপডেট করে দিন। এটা জরুরি নয়।,bn,bengali,no,account,low
+449,"सपोर्ट टीम, नमस्ते, कृपया मेरे अकाउंट का ईमेल पता बदल दें। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,account,high
+450,"I got a phishing email that looked like it came from your company and I clicked the link. This is quite important, please look at it today.",en,latin,no,security_incident,high
+451,"Hello, Someone changed my password and email without my permission. Please treat this as an emergency.",en,latin,no,security_incident,urgent
+452,कृपया मेरे अकाउंट का ईमेल पता बदल दें। फ़ुर्सत में देख लीजिए।,hi,devanagari,no,account,low
+453,"সাপোর্ট টিমকে নমস্কার, আমার কোম্পানির অ্যাকাউন্টে একজন নতুন ইউজার যোগ করতে চাই। আমাদের গ্রাহকরা অপেক্ষা করছেন, আজই উত্তর দিন।",bn,bengali,no,account,high
+454,"I forgot my password and the reset link is not arriving. Our customers are waiting, please reply today.",en,latin,no,account,high
+455,"नमस्ते, इस महीने मेरे Pro सब्सक्रिप्शन का पैसा दो बार कट गया है। हर मिनट हमारा नुकसान हो रहा है।",hi,devanagari,no,billing,urgent
+456,"হ্যালো সাপোর্ট, দয়া করে আপনাদের সেবার ব্রোশিওর পাঠিয়ে দিন। এই সপ্তাহের মধ্যে হয়ে গেলে ভালো হয়।",bn,bengali,no,other,medium
+457,"hello support, keu amar onumoti chhara password ar email bodle diyeche. doya kore eta ke emergency mone korun.",bn,latin,yes,security_incident,urgent
+458,"Hi team, The pages have been very slow since the last update. Please treat this as an emergency.",en,latin,no,technical,urgent
+459,"मेरे अकाउंट में कोई अनजान डिवाइस लॉगिन है। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,security_incident,high
+460,"नमस्ते, कृपया अपनी सेवाओं का ब्रोशर भेज दें। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,other,high
+461,"Hello support, Please send me a brochure about your services. I need this sorted this week.",en,latin,no,other,medium
+462,"Support team ke nomoshkar, Ami auto-renewal bondho korte chai ar refund chai. Kono tara nei, somoy pele uttor diben.",bn,latin,yes,billing,low
+463,"Hello, I got a phishing email that looked like it came from your company and I clicked the link. This is affecting our work, please help soon.",en,latin,no,security_incident,high
+464,"hello support team, main password bhool gaya hoon aur reset link nahi aa raha. fursat mein dekh lijiye.",hi,latin,yes,account,low
+465,"সাপোর্ট টিমকে নমস্কার, আমি কীভাবে আমার অ্যাকাউন্ট বন্ধ করতে পারি? কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,account,low
+466,Sync between the mobile app and the website has stopped working. This is not urgent.,en,latin,no,technical,low
+467,"सपोर्ट टीम, नमस्ते, मुझे आपकी कंपनी के नाम से एक फ़िशिंग ईमेल मिला और मैंने उसका लिंक खोल दिया। इससे हमारा काम रुक रहा है, कृपया जल्दी मदद करें।",hi,devanagari,no,security_incident,high
+468,"Hello, Please send me the GST invoice for last month's payment. This is urgent, please respond immediately!",en,latin,no,billing,urgent
+469,"Hello support team, Chhutti ke din aapke kaam ka time kya rehta hai? Please ise emergency samjhiye.",hi,latin,yes,other,urgent
+470,"hello support, gato update er por theke page gulo khub dhire cholche. amader grahokra opekkha korchen, aajoi uttor din.",bn,latin,yes,technical,high
+471,"Support team ke nomoshkar, Barbar bhul login korar jonno amar account lock hoye geche. Amader grahokra opekkha korchen, aajoi uttor din.",bn,latin,yes,account,high
+472,"Hello support, I was charged twice for my Pro subscription this month. We are losing money every minute.",en,latin,no,billing,urgent
+473,"Support team ke nomoshkar, Ami apnader support team shomporke motamot janate chai. Eta joruri noy.",bn,latin,yes,other,low
+474,"Hi team, My account is locked after too many login attempts. This is quite important, please look at it today.",en,latin,no,account,high
+475,"আমার অ্যাকাউন্টে একটি অচেনা ডিভাইস লগইন করা আছে। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,security_incident,high
+476,"hello support team, main aapki support team ke baare mein feedback dena chahta hoon. please ek-do din mein reply kijiye.",hi,latin,yes,other,medium
+477,"Nomoshkar, Ei mashe amar Basic subscription er taka duibar kete niyeche. Kono tara nei, somoy pele uttor diben.",bn,latin,yes,billing,low
+478,"नमस्ते, क्या आप अपने पार्टनर प्रोग्राम की जानकारी भेज सकते हैं? यह ज़रूरी नहीं है।",hi,devanagari,no,other,low
+479,"Hello support team, Kya Kolkata mein aapka office hai jahan main aa sakoon? Isse hamara kaam ruk raha hai, please jaldi madad kijiye.",hi,latin,yes,other,high
+480,"namaste, mera rs 799 ka refund abhi tak nahi aaya. yeh zaroori nahi hai.",hi,latin,yes,billing,low
+481,kya aap apne partner programme ki jaankari bhej sakte hain? yeh zaroori nahi hai.,hi,latin,yes,other,low
+482,"হ্যালো সাপোর্ট, এই মাসে আমার Pro সাবস্ক্রিপশনের টাকা দুইবার কেটে নিয়েছে। প্রতি মিনিটে আমাদের ক্ষতি হচ্ছে।",bn,bengali,no,billing,urgent
+483,"হ্যালো সাপোর্ট, কলকাতায় কি আপনাদের অফিস আছে যেখানে আমি যেতে পারি? দয়া করে এটাকে ইমার্জেন্সি মনে করুন।",bn,bengali,no,other,urgent
+484,Someone changed my password and email without my permission. Please treat this as an emergency.,en,latin,no,security_incident,urgent
+485,"hello support team, main auto-renewal band karna chahta hoon aur refund chahiye. yeh zaroori nahi hai",hi,latin,yes,billing,low
+486,"Hello support, I would like to give feedback about your support team. We are losing money every minute.",en,latin,no,other,urgent
+487,"Hello, The Android app crashes every time I open the reports page. This is quite important, please look at it today.",en,latin,no,technical,high
+488,"Hi team, How can I close my account? Please reply within a day or two.",en,latin,no,account,medium
+489,"Hi team, The invoice shows Rs 999 but my plan costs less than that. This is affecting our work, please help soon.",en,latin,no,billing,high
+490,"Hello support, Please send me a brochure about your services. Our customers are waiting, please reply today.",en,latin,no,other,high
+491,"Apnader company'r naame ekta phishing email peyechi ar ami link e click kore felechi. Amader grahokra opekkha korchen, aajoi uttor din",bn,latin,yes,security_incident,high
+492,Please send me the GST invoice for last month's payment. This is not urgent.,en,latin,no,billing,low
+493,"namaste, please meri profile mein company ka naam update kar dijiye. jaldi dekh lijiye please.",hi,latin,yes,account,medium
+494,"Hello support, The iPhone app crashes every time I open the reports page. Please reply within a day or two.",en,latin,no,technical,medium
+495,"Hello support, Can you send me details of your partner programme? I need this sorted this week.",en,latin,no,other,medium
+496,"হ্যালো সাপোর্ট, এক্সেলে এক্সপোর্ট করলে ফাঁকা ফাইল তৈরি হচ্ছে। এটা খুব জরুরি, এখনই উত্তর দিন!",bn,bengali,no,technical,urgent
+497,"হ্যালো সাপোর্ট, এক্সেলে এক্সপোর্ট করলে ফাঁকা ফাইল তৈরি হচ্ছে। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,technical,high
+498,"Hello support, My account is locked after too many login attempts. Please reply within a day or two.",en,latin,no,account,medium
+499,"সাপোর্ট টিমকে নমস্কার, গত আপডেটের পর থেকে পেজগুলো খুব ধীর চলছে। কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,technical,low
+500,"Hello support, Doya kore gato masher payment er GST invoice pathiye din. Ektu taratari dekhe nien.",bn,latin,yes,billing,medium
+501,"Namaste, File upload karne par error 500 aa raha hai. Fursat mein dekh lijiye",hi,latin,yes,technical,low
+502,"My account is locked after too many login attempts. This is affecting our work, please help soon.",en,latin,no,account,high
+503,"My account is locked after too many login attempts. No hurry, reply when you have time.",en,latin,no,account,low
+504,"Hello support, My refund of Rs 499 has not arrived yet. No hurry, reply when you have time.",en,latin,no,billing,low
+505,bank se rs 4999 kat gaye lekin order mein payment baaki dikh raha hai. har minute hamara nuksaan ho raha hai.,hi,latin,yes,billing,urgent
+506,"Hi team, I want to add a new user to our company account. This is not urgent.",en,latin,no,account,low
+507,"Hi team, I got a phishing email that looked like it came from your company and I clicked the link. This is quite important, please look at it today.",en,latin,no,security_incident,high
+508,"Hello, I want to cancel auto-renewal and get a refund. This is quite important, please look at it today.",en,latin,no,billing,high
+509,"support team ke nomoshkar, ami password bhule giyechi ar reset link ashche na. ete amader kaj atke jacche, doya kore taratari sahajyo korun.",bn,latin,yes,account,high
+510,"Hello support, I was charged twice for my Business subscription this month. I need this sorted this week.",en,latin,no,billing,medium
+511,"হ্যালো সাপোর্ট, ইনভয়েসে ₹1499 দেখাচ্ছে কিন্তু আমার প্ল্যান এর চেয়ে সস্তা। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,billing,medium
+512,"namaste, please mere account ka email address badal dijiye. fursat mein dekh lijiye.",hi,latin,yes,account,low
+513,"namaste, kya aap apne partner programme ki jaankari bhej sakte hain? jaldi dekh lijiye please.",hi,latin,yes,other,medium
+514,"Dashboard bas load hota rehta hai, koi data nahi dikhta. Jaldi dekh lijiye please.",hi,latin,yes,technical,medium
+515,"Namaste, Kisi ne meri permission ke bina password aur email badal diya hai. Yeh bahut urgent hai, turant reply kijiye!",hi,latin,yes,security_incident,urgent
+516,"सपोर्ट टीम, नमस्ते, मैं पासवर्ड भूल गया हूँ और रीसेट लिंक नहीं आ रहा। कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,account,low
+517,"hello support, amar mone hocche amar account hack hoyeche, onno shohor theke login dekhacche. eta khub joruri, ekhoni uttor din",bn,latin,yes,security_incident,urgent
+518,"Hello support, Do you have an office in Kolkata that I can visit? No hurry, reply when you have time.",en,latin,no,other,low
+519,"hello support team, chhutti ke din aapke kaam ka time kya rehta hai? yeh bahut urgent hai, turant reply kijiye!",hi,latin,yes,other,urgent
+520,इस महीने मेरे Pro सब्सक्रिप्शन का पैसा दो बार कट गया है। कृपया इसे इमरजेंसी समझें।,hi,devanagari,no,billing,urgent
+521,"নমস্কার, ইনভয়েসে ₹799 দেখাচ্ছে কিন্তু আমার প্ল্যান এর চেয়ে সস্তা। এটা জরুরি নয়।",bn,bengali,no,billing,low
+522,"सपोर्ट टीम, नमस्ते, मेरे अकाउंट में कोई अनजान डिवाइस लॉगिन है। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,security_incident,high
+523,"হ্যালো সাপোর্ট, দয়া করে গত মাসের পেমেন্টের জিএসটি ইনভয়েস পাঠিয়ে দিন। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,billing,medium
+524,kya aap staff ke liye training dete hain? jaldi dekh lijiye please.,hi,latin,yes,other,medium
+525,Exporting to Excel gives me an empty file. This is not urgent.,en,latin,no,technical,low
+526,"Hi team, I get error 500 when I upload a file. This is affecting our work, please help soon.",en,latin,no,technical,high
+527,Main password bhool gaya hoon aur reset link nahi aa raha. Jaldi dekh lijiye please.,hi,latin,yes,account,medium
+528,"Hi team, My account is locked after too many login attempts. Please reply within a day or two.",en,latin,no,account,medium
+529,"hello support, mobile app ar website er moddhe sync bondho hoye geche. doya kore eta ke emergency mone korun.",bn,latin,yes,technical,urgent
+530,"My refund of Rs 1499 has not arrived yet. This is urgent, please respond immediately!",en,latin,no,billing,urgent
+531,फ़ाइल अपलोड करने पर error 500 आ रहा है। कृपया इसे इमरजेंसी समझें।,hi,devanagari,no,technical,urgent
+532,"nomoshkar, amar mone hocche amar account hack hoyeche, onno shohor theke login dekhacche. proti minute amader khoti hocche.",bn,latin,yes,security_incident,urgent
+533,"নমস্কার, আপনাদের পার্টনার প্রোগ্রামের তথ্য কি পাঠাতে পারবেন? একটু তাড়াতাড়ি দেখে নেবেন।",bn,bengali,no,other,medium
+534,"Hello support, All our files are encrypted and there is a ransom note asking for bitcoin. Please treat this as an emergency.",en,latin,no,security_incident,urgent
+535,Kisi ne meri permission ke bina password aur email badal diya hai. Please ise emergency samjhiye.,hi,latin,yes,security_incident,urgent
+536,"namaste, file upload karne par error 500 aa raha hai. hamare customers wait kar rahe hain, aaj hi reply kijiye",hi,latin,yes,technical,high
+537,"Nomoshkar, Chhutir diney apnader kajer shomoy ki thake? Amader grahokra opekkha korchen, aajoi uttor din",bn,latin,yes,other,high
+538,"namaskar, mere account mein koi anjaan device login hai. isse hamara kaam ruk raha hai, please jaldi madad kijiye",hi,latin,yes,security_incident,high
+539,"nomoshkar, ami auto-renewal bondho korte chai ar refund chai. ei saptaher moddhe hoye gele bhalo hoy",bn,latin,yes,billing,medium
+540,"namaste, pichle mahine ke payment ka gst invoice bhej dijiye. please ise emergency samjhiye.",hi,latin,yes,billing,urgent
+541,"Hello, Please send me a brochure about your services. I need this sorted this week.",en,latin,no,other,medium
+542,"নমস্কার, আমি কীভাবে আমার অ্যাকাউন্ট বন্ধ করতে পারি? এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,account,high
+543,"হ্যালো সাপোর্ট, আমি আপনাদের সাপোর্ট টিম সম্পর্কে মতামত জানাতে চাই। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,other,high
+544,"Hello, Do you offer training for staff? This is affecting our work, please help soon.",en,latin,no,other,high
+545,"Hello support, Someone changed my password and email without my permission. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+546,"Namaste, Bank se Rs 1499 kat gaye lekin order mein payment baaki dikh raha hai. Jaldi dekh lijiye please.",hi,latin,yes,billing,medium
+547,"nomoshkar, ami password bhule giyechi ar reset link ashche na. proti minute amader khoti hocche.",bn,latin,yes,account,urgent
+548,क्या आप अपने पार्टनर प्रोग्राम की जानकारी भेज सकते हैं? यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।,hi,devanagari,no,other,medium
+549,"Namaskar, iPhone app report page kholte hi band ho jata hai. Har minute hamara nuksaan ho raha hai.",hi,latin,yes,technical,urgent
+550,"নমস্কার, আপনারা কি কর্মীদের জন্য প্রশিক্ষণ দেন? দয়া করে এটাকে ইমার্জেন্সি মনে করুন।",bn,bengali,no,other,urgent
+551,"Hello support team, Kisi ne meri permission ke bina password aur email badal diya hai. Yeh bahut urgent hai, turant reply kijiye!",hi,latin,yes,security_incident,urgent
+552,"Hi team, My refund of Rs 1499 has not arrived yet. This is quite important, please look at it today.",en,latin,no,billing,high
+553,"Namaste, Invoice mein Rs 4999 dikh raha hai lekin mera plan isse sasta hai. Hamare customers wait kar rahe hain, aaj hi reply kijiye.",hi,latin,yes,billing,high
+554,हमारी सारी फ़ाइलें एन्क्रिप्ट हो गई हैं और बिटकॉइन माँगने वाला रैंसम नोट आया है। हर मिनट हमारा नुकसान हो रहा है।,hi,devanagari,no,security_incident,urgent
+555,"Hello, I think my account was hacked, I can see logins from another city. Please treat this as an emergency.",en,latin,no,security_incident,urgent
+556,"Hello support, I would like to give feedback about your support team. This is quite important, please look at it today.",en,latin,no,other,high
+557,"Support team ke nomoshkar, Amar account e ekta ochena device login kora ache. Ete amader kaj atke jacche, doya kore taratari sahajyo korun",bn,latin,yes,security_incident,high
+558,"excel e export korle faka file toiri hocche. kono tara nei, somoy pele uttor diben.",bn,latin,yes,technical,low
+559,Kya aap staff ke liye training dete hain? Please ek-do din mein reply kijiye.,hi,latin,yes,other,medium
+560,"कृपया पिछले महीने के भुगतान का जीएसटी इनवॉइस भेज दें। कोई जल्दी नहीं है, जब समय मिले जवाब दें।",hi,devanagari,no,billing,low
+561,"मैं पासवर्ड भूल गया हूँ और रीसेट लिंक नहीं आ रहा। हमारे ग्राहक इंतज़ार कर रहे हैं, कृपया आज ही जवाब दें।",hi,devanagari,no,account,high
+562,"Hello, Please send me a brochure about your services. We are losing money every minute.",en,latin,no,other,urgent
+563,Please meri profile mein company ka naam update kar dijiye. Jaldi dekh lijiye please.,hi,latin,yes,account,medium
+564,"সাপোর্ট টিমকে নমস্কার, ছুটির দিনে আপনাদের কাজের সময় কী থাকে? দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,other,medium
+565,"Hello, Can you send me details of your partner programme? Please reply within a day or two.",en,latin,no,other,medium
+566,Please change the email address on my account. Please have a look soon.,en,latin,no,account,medium
+567,"সাপোর্ট টিমকে নমস্কার, গত আপডেটের পর থেকে পেজগুলো খুব ধীর চলছে। একটু তাড়াতাড়ি দেখে নেবেন।",bn,bengali,no,technical,medium
+568,"সাপোর্ট টিমকে নমস্কার, গত আপডেটের পর থেকে পেজগুলো খুব ধীর চলছে। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,technical,medium
+569,"Nomoshkar, Invoice e Rs 499 dekhacche kintu amar plan er cheye sasta. Doya kore ek-dui diner moddhe uttor din.",bn,latin,yes,billing,medium
+570,"chhutti ke din aapke kaam ka time kya rehta hai? isse hamara kaam ruk raha hai, please jaldi madad kijiye",hi,latin,yes,other,high
+571,"Hi team, How can I close my account? We are losing money every minute.",en,latin,no,account,urgent
+572,"Hello support team, Kisi ne meri permission ke bina password aur email badal diya hai. Please ise emergency samjhiye",hi,latin,yes,security_incident,urgent
+573,"hello support team, kisi ne meri permission ke bina password aur email badal diya hai. har minute hamara nuksaan ho raha hai",hi,latin,yes,security_incident,urgent
+574,"Hello, An unknown device is logged in to my account. Our customers are waiting, please reply today.",en,latin,no,security_incident,high
+575,"Hello support, I think my account was hacked, I can see logins from another city. This is urgent, please respond immediately!",en,latin,no,security_incident,urgent
+576,"Do you offer training for staff? This is quite important, please look at it today.",en,latin,no,other,high
+577,"namaste, kya kolkata mein aapka office hai jahan main aa sakoon? yeh zaroori nahi hai.",hi,latin,yes,other,low
+578,"Hello support, Please send me a brochure about your services. Whenever you get a chance is fine.",en,latin,no,other,low
+579,Doya kore gato masher payment er GST invoice pathiye din. Doya kore ek-dui diner moddhe uttor din.,bn,latin,yes,billing,medium
+580,"Hello support, I want to add a new user to our company account. Please have a look soon.",en,latin,no,account,medium
+581,"Hello, The invoice shows Rs 999 but my plan costs less than that. No hurry, reply when you have time.",en,latin,no,billing,low
+582,The dashboard keeps loading and never shows any data. Please have a look soon.,en,latin,no,technical,medium
+583,My refund of Rs 799 has not arrived yet. I need this sorted this week.,en,latin,no,billing,medium
+584,"An unknown device is logged in to my account. This is quite important, please look at it today.",en,latin,no,security_incident,high
+585,"Hello, My account shows transactions that I did not make. We are losing money every minute.",en,latin,no,security_incident,urgent
+586,"নমস্কার, আমার ₹499 রিফান্ড এখনও আসেনি। এতে আমাদের কাজ আটকে যাচ্ছে, দয়া করে তাড়াতাড়ি সাহায্য করুন।",bn,bengali,no,billing,high
+587,"Hi team, Please update the company name on my profile. This is not urgent.",en,latin,no,account,low
+588,"সাপোর্ট টিমকে নমস্কার, ব্যাংক থেকে ₹499 কেটে নিয়েছে কিন্তু অর্ডারে পেমেন্ট বাকি দেখাচ্ছে। কোনো তাড়া নেই, সময় পেলে উত্তর দেবেন।",bn,bengali,no,billing,low
+589,"Hello, I think my account was hacked, I can see logins from another city. We are losing money every minute.",en,latin,no,security_incident,urgent
+590,"नमस्कार, Android ऐप रिपोर्ट पेज खोलते ही बंद हो जाता है। यह इस हफ़्ते तक ठीक हो जाए तो अच्छा रहेगा।",hi,devanagari,no,technical,medium
+591,"Hello support, Kolkata te ki apnader office ache jekhane ami jete pari? Kono tara nei, somoy pele uttor diben",bn,latin,yes,other,low
+592,"হ্যালো সাপোর্ট, দয়া করে আপনাদের সেবার ব্রোশিওর পাঠিয়ে দিন। সময় হলে দেখে নেবেন।",bn,bengali,no,other,low
+593,"namaste, mobile app aur website ke beech sync band ho gaya hai. please ek-do din mein reply kijiye.",hi,latin,yes,technical,medium
+594,আমার কোম্পানির অ্যাকাউন্টে একজন নতুন ইউজার যোগ করতে চাই। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।,bn,bengali,no,account,medium
+595,"नमस्ते, मेरे अकाउंट में कोई अनजान डिवाइस लॉगिन है। यह काफ़ी ज़रूरी है, आज ही देखिए।",hi,devanagari,no,security_incident,high
+596,"Hello support team, Mujhe lagta hai mera account hack ho gaya hai, doosre shehar se login dikh rahe hain. Please ise emergency samjhiye.",hi,latin,yes,security_incident,urgent
+597,My account is locked after too many login attempts. I need this sorted this week.,en,latin,no,account,medium
+598,"Namaskar, Main apna account kaise band kar sakta hoon? Jaldi dekh lijiye please.",hi,latin,yes,account,medium
+599,इस महीने मेरे Pro सब्सक्रिप्शन का पैसा दो बार कट गया है। हर मिनट हमारा नुकसान हो रहा है।,hi,devanagari,no,billing,urgent
+600,"সাপোর্ট টিমকে নমস্কার, দয়া করে গত মাসের পেমেন্টের জিএসটি ইনভয়েস পাঠিয়ে দিন। দয়া করে এক-দুই দিনের মধ্যে উত্তর দিন।",bn,bengali,no,billing,medium

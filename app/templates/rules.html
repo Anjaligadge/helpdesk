@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Routing rules · Helpdesk{% endblock %}
+{% block content %}
+<h1>Routing rules</h1>
+<p class="lead">The first enabled rule that matches sends the ticket to its queue. Lower priority numbers are checked first. "Any" matches everything. Tickets the system is less than {{ (100 * threshold) | round | int }}% sure about go to Triage before any rule runs (change this in <code>settings.toml</code>).</p>
+
+{% if errors %}<div class="alert" role="alert">The rule was not saved: {{ errors.values() | join(" ") }}</div>{% endif %}
+
+<div class="table-wrap">
+<table class="rules">
+  <thead><tr><th>On</th><th>Name</th><th>Priority</th><th>Category</th><th>Urgency</th><th>Language</th><th>Send to</th><th></th></tr></thead>
+  <tbody>
+    {% for r in rules %}
+    <tr>
+      <td><input form="rule-{{ r.id }}" type="checkbox" name="enabled" value="1" {{ "checked" if r.enabled }} aria-label="Enabled"></td>
+      <td><input form="rule-{{ r.id }}" name="name" value="{{ r.name }}" maxlength="100" aria-label="Name"></td>
+      <td><input form="rule-{{ r.id }}" name="priority" type="number" min="1" max="9999" value="{{ r.priority }}" aria-label="Priority"></td>
+      <td><select form="rule-{{ r.id }}" name="category" aria-label="Category"><option value="">Any</option>{% for v in CATEGORIES %}<option value="{{ v }}" {{ "selected" if v == r.match_category }}>{{ LABELS[v] }}</option>{% endfor %}</select></td>
+      <td><select form="rule-{{ r.id }}" name="urgency" aria-label="Urgency"><option value="">Any</option>{% for v in URGENCIES %}<option value="{{ v }}" {{ "selected" if v == r.match_urgency }}>{{ LABELS[v] }}</option>{% endfor %}</select></td>
+      <td><select form="rule-{{ r.id }}" name="language" aria-label="Language"><option value="">Any</option>{% for v in LANGUAGES %}<option value="{{ v }}" {{ "selected" if v == r.match_language }}>{{ LABELS[v] }}</option>{% endfor %}</select></td>
+      <td><select form="rule-{{ r.id }}" name="queue_id" aria-label="Queue">{% for q in queues %}<option value="{{ q.id }}" {{ "selected" if q.id == r.queue_id }}>{{ q.name }}</option>{% endfor %}</select></td>
+      <td class="actions">
+        <form id="rule-{{ r.id }}" method="post" action="/admin/rules/{{ r.id }}">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button type="submit">Save</button></form>
+        <form method="post" action="/admin/rules/{{ r.id }}/delete" data-confirm="Delete the rule {{ r.name }}?">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button type="submit" class="secondary">Delete</button></form>
+      </td>
+    </tr>
+    {% else %}
+    <tr><td colspan="8" class="muted center">No rules yet. Every ticket will go to Triage until you add one.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+
+<h2>Add a rule</h2>
+<form class="card inline-form" method="post" action="/admin/rules">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <label>Name <input name="name" maxlength="100" required></label>
+  <label>Priority <input name="priority" type="number" min="1" max="9999" value="100" required></label>
+  <label>Category <select name="category"><option value="">Any</option>{% for v in CATEGORIES %}<option value="{{ v }}">{{ LABELS[v] }}</option>{% endfor %}</select></label>
+  <label>Urgency <select name="urgency"><option value="">Any</option>{% for v in URGENCIES %}<option value="{{ v }}">{{ LABELS[v] }}</option>{% endfor %}</select></label>
+  <label>Language <select name="language"><option value="">Any</option>{% for v in LANGUAGES %}<option value="{{ v }}">{{ LABELS[v] }}</option>{% endfor %}</select></label>
+  <label>Send to <select name="queue_id">{% for q in queues %}<option value="{{ q.id }}">{{ q.name }}</option>{% endfor %}</select></label>
+  <button type="submit">Add rule</button>
+</form>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Submit a ticket · Helpdesk{% endblock %}
+{% block content %}
+<h1>How can we help?</h1>
+<p class="lead">Write in Hindi, Bangla or English. Romanised text such as Hinglish or Banglish is fine too.</p>
+
+{% if errors %}
+<div class="alert" role="alert">Please fix the highlighted fields and send again.</div>
+{% endif %}
+
+<form method="post" action="/tickets" class="card" novalidate>
+  <label>Your name
+    <input name="name" value="{{ values.get('name', '') }}" maxlength="100" required>
+    {% if errors.name %}<span class="error">{{ errors.name }}</span>{% endif %}
+  </label>
+  <label>Email address
+    <input name="email" type="email" value="{{ values.get('email', '') }}" maxlength="254" required>
+    {% if errors.email %}<span class="error">{{ errors.email }}</span>{% endif %}
+  </label>
+  <label>Subject
+    <input name="subject" value="{{ values.get('subject', '') }}" maxlength="150" required>
+    {% if errors.subject %}<span class="error">{{ errors.subject }}</span>{% endif %}
+  </label>
+  <label>Describe the problem
+    <textarea name="message" rows="7" maxlength="5000" dir="auto" required>{{ values.get('message', '') }}</textarea>
+    {% if errors.message %}<span class="error">{{ errors.message }}</span>{% endif %}
+  </label>
+  <button type="submit">Send ticket</button>
+</form>
+{% endblock %}

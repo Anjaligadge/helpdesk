@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Helpdesk{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Helpdesk</a>
+    <nav>
+      <a href="/">Submit a ticket</a>
+      {% if user %}
+      <a href="/queues">Agent queues</a>
+      <a href="/reports">Reports</a>
+      {% if user.role == "admin" %}
+      <a href="/admin/rules">Routing rules</a>
+      <a href="/admin/users">Users</a>
+      <a href="/admin/status">Status</a>
+      {% endif %}
+      {% endif %}
+    </nav>
+    <div class="who">
+      {% if user %}
+      <a href="/account">{{ user.name }} ({{ user.role | label }})</a>
+      <form method="post" action="/logout">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <button type="submit" class="link">Sign out</button>
+      </form>
+      {% else %}
+      <a href="/login">Agent sign in</a>
+      {% endif %}
+    </div>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

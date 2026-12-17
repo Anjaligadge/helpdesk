@@ -1,0 +1,161 @@
+﻿no,form,category,draft_reply,ok (yes/no),reviewer_fix,reviewer_name
+1,Hindi,billing,"नमस्ते Rahul,
+
+हमें आपका संदेश मिल गया है। आपका टिकट नंबर HD-000123 है।
+
+हम आपके भुगतान की जानकारी की जाँच कर रहे हैं। अगर कोई गलत राशि कटी है तो उसे सुधारा जाएगा, और हम जल्द ही आपको बताएँगे।
+
+धन्यवाद,
+सपोर्ट टीम",,,
+2,Hindi,technical,"नमस्ते Rahul,
+
+हमें आपका संदेश मिल गया है। आपका टिकट नंबर HD-000123 है।
+
+हमारी तकनीकी टीम इस समस्या की जाँच कर रही है। कृपया बताइए कि समस्या कब से आ रही है और स्क्रीन पर क्या संदेश दिख रहा है।
+
+धन्यवाद,
+सपोर्ट टीम",,,
+3,Hindi,security_incident,"नमस्ते Rahul,
+
+हमें आपका संदेश मिल गया है। आपका टिकट नंबर HD-000123 है।
+
+आपकी सुरक्षा हमारे लिए सबसे ज़रूरी है। कृपया तुरंत अपना पासवर्ड बदल लें और किसी संदिग्ध लिंक पर क्लिक न करें। हमारी सुरक्षा टीम इस मामले को प्राथमिकता से देख रही है।
+
+धन्यवाद,
+सपोर्ट टीम",,,
+4,Hindi,account,"नमस्ते Rahul,
+
+हमें आपका संदेश मिल गया है। आपका टिकट नंबर HD-000123 है।
+
+हम आपके अकाउंट से जुड़े अनुरोध को देख रहे हैं। कृपया अपने पंजीकृत ईमेल पते की पुष्टि कर दें ताकि हम आगे बढ़ सकें।
+
+धन्यवाद,
+सपोर्ट टीम",,,
+5,Hindi,other,"नमस्ते Rahul,
+
+हमें आपका संदेश मिल गया है। आपका टिकट नंबर HD-000123 है।
+
+आपके संदेश के लिए धन्यवाद। हम जानकारी जुटाकर जल्द ही आपको उत्तर देंगे।
+
+धन्यवाद,
+सपोर्ट टीम",,,
+6,Hinglish,billing,"Namaste Rahul,
+
+Humein aapka sandesh mil gaya hai. Aapka ticket number HD-000123 hai.
+
+Hum aapke payment ki jaankari ki jaanch kar rahe hain. Agar koi galat amount kata hai to use theek kiya jayega, aur hum jald hi aapko bataenge.
+
+Dhanyavaad,
+Support Team",,,
+7,Hinglish,technical,"Namaste Rahul,
+
+Humein aapka sandesh mil gaya hai. Aapka ticket number HD-000123 hai.
+
+Hamari technical team is samasya ki jaanch kar rahi hai. Kripya bataiye ki samasya kab se aa rahi hai aur screen par kya message dikh raha hai.
+
+Dhanyavaad,
+Support Team",,,
+8,Hinglish,security_incident,"Namaste Rahul,
+
+Humein aapka sandesh mil gaya hai. Aapka ticket number HD-000123 hai.
+
+Aapki suraksha hamare liye sabse zaroori hai. Kripya turant apna password badal lein aur kisi sandigdh link par click na karein. Hamari security team is maamle ko praathmikta se dekh rahi hai.
+
+Dhanyavaad,
+Support Team",,,
+9,Hinglish,account,"Namaste Rahul,
+
+Humein aapka sandesh mil gaya hai. Aapka ticket number HD-000123 hai.
+
+Hum aapke account se jude anurodh ko dekh rahe hain. Kripya apne registered email address ki pushti kar dein taaki hum aage badh sakein.
+
+Dhanyavaad,
+Support Team",,,
+10,Hinglish,other,"Namaste Rahul,
+
+Humein aapka sandesh mil gaya hai. Aapka ticket number HD-000123 hai.
+
+Aapke sandesh ke liye dhanyavaad. Hum jaankari jutakar jald hi aapko uttar denge.
+
+Dhanyavaad,
+Support Team",,,
+11,Bangla,billing,"নমস্কার Rahul,
+
+আপনার বার্তা আমরা পেয়েছি। আপনার টিকিট নম্বর HD-000123।
+
+আমরা আপনার পেমেন্টের তথ্য যাচাই করছি। ভুল টাকা কাটা হয়ে থাকলে তা ঠিক করে দেওয়া হবে, এবং খুব শীঘ্রই আমরা আপনাকে জানাব।
+
+ধন্যবাদ,
+সাপোর্ট টিম",,,
+12,Bangla,technical,"নমস্কার Rahul,
+
+আপনার বার্তা আমরা পেয়েছি। আপনার টিকিট নম্বর HD-000123।
+
+আমাদের প্রযুক্তি দল সমস্যাটি খতিয়ে দেখছে। সমস্যাটি কবে থেকে হচ্ছে এবং পর্দায় কী বার্তা দেখাচ্ছে, দয়া করে আমাদের জানান।
+
+ধন্যবাদ,
+সাপোর্ট টিম",,,
+13,Bangla,security_incident,"নমস্কার Rahul,
+
+আপনার বার্তা আমরা পেয়েছি। আপনার টিকিট নম্বর HD-000123।
+
+আপনার নিরাপত্তা আমাদের কাছে সবচেয়ে গুরুত্বপূর্ণ। দয়া করে এখনই আপনার পাসওয়ার্ড বদলে ফেলুন এবং কোনো সন্দেহজনক লিংকে ক্লিক করবেন না। আমাদের নিরাপত্তা দল বিষয়টি অগ্রাধিকার দিয়ে দেখছে।
+
+ধন্যবাদ,
+সাপোর্ট টিম",,,
+14,Bangla,account,"নমস্কার Rahul,
+
+আপনার বার্তা আমরা পেয়েছি। আপনার টিকিট নম্বর HD-000123।
+
+আমরা আপনার অ্যাকাউন্ট সংক্রান্ত অনুরোধটি দেখছি। এগিয়ে যাওয়ার জন্য দয়া করে আপনার নিবন্ধিত ইমেল ঠিকানাটি নিশ্চিত করুন।
+
+ধন্যবাদ,
+সাপোর্ট টিম",,,
+15,Bangla,other,"নমস্কার Rahul,
+
+আপনার বার্তা আমরা পেয়েছি। আপনার টিকিট নম্বর HD-000123।
+
+আপনার বার্তার জন্য ধন্যবাদ। তথ্য সংগ্রহ করে আমরা শীঘ্রই আপনাকে উত্তর দেব।
+
+ধন্যবাদ,
+সাপোর্ট টিম",,,
+16,Banglish,billing,"Nomoshkar Rahul,
+
+Apnar barta amra peyechi. Apnar ticket number HD-000123.
+
+Amra apnar payment er tothyo jachai korchi. Bhul taka kata hoye thakle ta thik kore deoya hobe, ebong khub shighroi amra apnake janabo.
+
+Dhonnobad,
+Support Team",,,
+17,Banglish,technical,"Nomoshkar Rahul,
+
+Apnar barta amra peyechi. Apnar ticket number HD-000123.
+
+Amader technical team somossyata khotiye dekhche. Somossyata kobe theke hocche ebong screen e ki barta dekhacche, doya kore amader janan.
+
+Dhonnobad,
+Support Team",,,
+18,Banglish,security_incident,"Nomoshkar Rahul,
+
+Apnar barta amra peyechi. Apnar ticket number HD-000123.
+
+Apnar nirapotta amader kache shobcheye gurutwopurno. Doya kore ekhoni apnar password bodle felun ebong kono shondehojonok link e click korben na. Amader security team bishoyti ogradhikar diye dekhche.
+
+Dhonnobad,
+Support Team",,,
+19,Banglish,account,"Nomoshkar Rahul,
+
+Apnar barta amra peyechi. Apnar ticket number HD-000123.
+
+Amra apnar account shongkranto onurodhti dekhchi. Egiye jawar jonno doya kore apnar nibondhito email thikanati nishchit korun.
+
+Dhonnobad,
+Support Team",,,
+20,Banglish,other,"Nomoshkar Rahul,
+
+Apnar barta amra peyechi. Apnar ticket number HD-000123.
+
+Apnar bartar jonno dhonnobad. Tothyo shongroho kore amra shighroi apnake uttor debo.
+
+Dhonnobad,
+Support Team",,,

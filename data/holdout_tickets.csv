@@ -1,0 +1,61 @@
+text,language,script,romanised,category,urgency
+"Why did my card get billed on the 3rd when my renewal date is the 15th?",en,latin,no,billing,medium
+"Need a copy of the receipt for my last two payments for our accounts team.",en,latin,no,billing,low
+"I upgraded to Pro yesterday but I am still being charged the old amount.",en,latin,no,billing,medium
+"Payment of Rs 2499 failed but the money left my account, please fix this today.",en,latin,no,billing,high
+"The login page just spins and never lets me in, tried Chrome and Edge.",en,latin,no,technical,high
+"Notifications stopped arriving on my phone after the update.",en,latin,no,technical,medium
+"Search returns no results even for things I know exist.",en,latin,no,technical,medium
+"The whole site is down for our entire team right now, nothing loads!",en,latin,no,technical,urgent
+"Someone from another country is using my account, I see sessions I did not start.",en,latin,no,security_incident,urgent
+"A file on our server turned into .locked and there is a message demanding payment in crypto.",en,latin,no,security_incident,urgent
+"Got a strange SMS with a link claiming to be from you, I opened it by mistake.",en,latin,no,security_incident,high
+"I am seeing a login alert from a device I do not recognise.",en,latin,no,security_incident,high
+"Can you merge my two accounts into one?",en,latin,no,account,low
+"I need to change the phone number linked to my profile.",en,latin,no,account,low
+"My team member left, please remove his access today.",en,latin,no,account,medium
+"I cannot sign in, the system says my account is suspended.",en,latin,no,account,high
+"Is there a student discount available?",en,latin,no,other,low
+"I would like to know if you can come for an on-site demo next month.",en,latin,no,other,low
+"Please share your company address for our vendor registration form.",en,latin,no,other,low
+"Thanks for the quick help last week, the team was great.",en,latin,no,other,low
+"मेरे कार्ड से दो बार भुगतान लिया गया है, कृपया एक वापस करें।",hi,devanagari,no,billing,medium
+"रसीद की कॉपी चाहिए, कृपया मेल कर दें।",hi,devanagari,no,billing,low
+"ऐप खोलते ही अटक जाता है और फिर बंद हो जाता है।",hi,devanagari,no,technical,medium
+"पूरी साइट हमारी टीम के लिए बंद है, कुछ भी नहीं खुल रहा, जल्दी देखिए!",hi,devanagari,no,technical,urgent
+"किसी ने मेरे खाते में घुसपैठ की है, मेरे बिना जाने सेटिंग बदल दी गई हैं।",hi,devanagari,no,security_incident,urgent
+"हमारे सर्वर की सारी फ़ाइलें लॉक हो गई हैं और पैसे माँगे जा रहे हैं।",hi,devanagari,no,security_incident,urgent
+"मेरा फ़ोन नंबर प्रोफ़ाइल में बदलना है।",hi,devanagari,no,account,low
+"लॉगिन करने पर लिखा आ रहा है कि खाता निलंबित है, कृपया देखें।",hi,devanagari,no,account,high
+"क्या विद्यार्थियों के लिए कोई छूट मिलती है?",hi,devanagari,no,other,low
+"अगले महीने ऑफ़िस में डेमो के लिए आ सकते हैं क्या?",hi,devanagari,no,other,low
+"mere card se do baar paisa liya gaya hai, ek wapas kar dijiye",hi,latin,yes,billing,medium
+"receipt ki copy chahiye mail kar dena",hi,latin,yes,billing,low
+"app kholte hi atak jata hai aur phir band ho jata hai",hi,latin,yes,technical,medium
+"poori site hamari team ke liye band hai kuch bhi nahi khul raha jaldi dekhiye!",hi,latin,yes,technical,urgent
+"kisi ne mere account mein ghuspaith ki hai mere bina jaane settings badal di gayi hain",hi,latin,yes,security_incident,urgent
+"hamare server ki saari files lock ho gayi hain aur paise maange ja rahe hain",hi,latin,yes,security_incident,urgent
+"mera phone number profile mein badalna hai",hi,latin,yes,account,low
+"login karne par likha aa raha hai ki account suspend hai please dekhiye",hi,latin,yes,account,high
+"kya students ke liye koi discount milta hai",hi,latin,yes,other,low
+"agle mahine office mein demo ke liye aa sakte hain kya",hi,latin,yes,other,low
+"আমার কার্ড থেকে দুইবার টাকা কাটা হয়েছে, একটা ফেরত দিন।",bn,bengali,no,billing,medium
+"রসিদের একটা কপি লাগবে, মেইল করে দেবেন।",bn,bengali,no,billing,low
+"অ্যাপ খুললেই আটকে যায় তারপর নিজে থেকে বন্ধ হয়ে যায়।",bn,bengali,no,technical,medium
+"পুরো সাইট আমাদের টিমের জন্য বন্ধ, কিছুই খুলছে না, তাড়াতাড়ি দেখুন!",bn,bengali,no,technical,urgent
+"কেউ আমার অ্যাকাউন্টে ঢুকে পড়েছে, আমার না জেনে সেটিংস বদলে গেছে।",bn,bengali,no,security_incident,urgent
+"আমাদের সার্ভারের সব ফাইল লক হয়ে গেছে আর টাকা চাওয়া হচ্ছে।",bn,bengali,no,security_incident,urgent
+"আমার প্রোফাইলের ফোন নম্বর বদলাতে হবে।",bn,bengali,no,account,low
+"লগইন করতে গেলে লেখা আসছে অ্যাকাউন্ট স্থগিত, একটু দেখুন।",bn,bengali,no,account,high
+"ছাত্রছাত্রীদের জন্য কি কোনো ছাড় আছে?",bn,bengali,no,other,low
+"আগামী মাসে অফিসে ডেমো দিতে আসতে পারবেন কি?",bn,bengali,no,other,low
+"amar card theke duibar taka kata hoyeche ekta ferot din",bn,latin,yes,billing,medium
+"roshider ekta copy lagbe mail kore deben",bn,latin,yes,billing,low
+"app khullei atke jay tarpor nije theke bondho hoye jay",bn,latin,yes,technical,medium
+"puro site amader team er jonno bondho kichui khulche na taratari dekhun!",bn,latin,yes,technical,urgent
+"keu amar account e dhuke porechhe amar na jene settings bodle geche",bn,latin,yes,security_incident,urgent
+"amader server er shob file lock hoye geche ar taka chawa hocche",bn,latin,yes,security_incident,urgent
+"amar profile er phone number bodlate hobe",bn,latin,yes,account,low
+"login korte gele lekha ashche account sthogito ektu dekhun",bn,latin,yes,account,high
+"chhatrochhatrider jonno ki kono chhar ache",bn,latin,yes,other,low
+"agami mashe office e demo dite ashte parben ki",bn,latin,yes,other,low

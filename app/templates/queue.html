@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}{{ queue.name }} · Helpdesk{% endblock %}
+{% block content %}
+<p><a href="/queues">&larr; All queues</a></p>
+<h1>{{ queue.name }}</h1>
+<p class="lead">{{ queue.description }}</p>
+<p class="small">
+  {% if show == "all" %}Showing all tickets. <a href="/queues/{{ queue.id }}">Show only open tickets</a>
+  {% else %}Showing open tickets. <a href="/queues/{{ queue.id }}?show=all">Show resolved and closed too</a>{% endif %}
+</p>
+
+{% if tickets %}
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Ticket</th><th>Subject</th><th>Language</th><th>Category</th><th>Urgency</th><th>Confidence</th><th>Status</th><th>First reply</th><th>Received</th></tr>
+  </thead>
+  <tbody>
+    {% for t in tickets %}
+    {% set sla = sla_of(t) %}
+    <tr>
+      <td><a href="/tickets/{{ t.number }}">{{ t.number }}</a></td>
+      <td dir="auto">{{ t.subject }}</td>
+      <td>{{ t.language | label }}</td>
+      <td>{{ t.category | label }}</td>
+      <td>{% if t.urgency %}<span class="badge {{ t.urgency }}">{{ t.urgency | label }}</span>{% else %}Not classified{% endif %}</td>
+      <td>{% if t.category_conf is not none %}{{ (100 * [t.language_conf, t.category_conf] | min) | round | int }}%{% else %}-{% endif %}</td>
+      <td>{{ t.status | label }}</td>
+      <td><span class="sla {{ sla.state }}">{{ sla.label }}</span></td>
+      <td>{{ t.created_at | local_time }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="muted">Most urgent first, then oldest first. Times are in the helpdesk time zone.</p>
+{% else %}
+<div class="card center muted">{% if show == "all" %}No tickets in this queue yet.{% else %}No open tickets in this queue.{% endif %}</div>
+{% endif %}
+{% endblock %}

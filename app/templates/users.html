@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Users · Helpdesk{% endblock %}
+{% block content %}
+<h1>Users</h1>
+<p class="lead">People who can sign in. Agents work tickets and see reports. Admins can also edit routing rules and manage users.</p>
+
+{% if notice %}
+<div class="alert info" role="status">New password for <strong>{{ notice.username }}</strong>: <code>{{ notice.password }}</code><br>
+This is shown only once. Give it to the user and ask them to change it under "My account".</div>
+{% endif %}
+{% if errors.user %}<div class="alert" role="alert">{{ errors.user }}</div>{% endif %}
+
+<div class="table-wrap">
+<table class="rules">
+  <thead><tr><th>Username</th><th>Name</th><th>Role</th><th>Active</th><th></th></tr></thead>
+  <tbody>
+    {% for u in users %}
+    <tr>
+      <td>{{ u.username }}</td>
+      <td><input form="user-{{ u.id }}" name="display_name" value="{{ u.display_name }}" maxlength="100" aria-label="Name"></td>
+      <td><select form="user-{{ u.id }}" name="role" aria-label="Role">{% for r in ROLES %}<option value="{{ r }}" {{ "selected" if r == u.role }}>{{ LABELS[r] }}</option>{% endfor %}</select></td>
+      <td><input form="user-{{ u.id }}" type="checkbox" name="active" value="1" {{ "checked" if u.active }} aria-label="Active"></td>
+      <td class="actions">
+        <form id="user-{{ u.id }}" method="post" action="/admin/users/{{ u.id }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button type="submit">Save</button>
+        </form>
+        <form method="post" action="/admin/users/{{ u.id }}/reset-password" data-confirm="Make a new password for {{ u.username }}? The old one stops working.">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button type="submit" class="secondary">Reset password</button>
+        </form>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+
+<h2>Add a user</h2>
+<form class="card inline-form" method="post" action="/admin/users">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <label>Username <input name="username" value="{{ values.get('username', '') }}" maxlength="50" required>
+    {% if errors.username %}<span class="error">{{ errors.username }}</span>{% endif %}</label>
+  <label>Name <input name="display_name" value="{{ values.get('display_name', '') }}" maxlength="100" required>
+    {% if errors.display_name %}<span class="error">{{ errors.display_name }}</span>{% endif %}</label>
+  <label>Role <select name="role">{% for r in ROLES %}<option value="{{ r }}" {{ "selected" if r == values.get('role', 'agent') }}>{{ LABELS[r] }}</option>{% endfor %}</select>
+    {% if errors.role %}<span class="error">{{ errors.role }}</span>{% endif %}</label>
+  <label>Password (at least 10 characters) <input name="password" type="password" autocomplete="new-password" maxlength="200" required>
+    {% if errors.password %}<span class="error">{{ errors.password }}</span>{% endif %}</label>
+  <button type="submit">Add user</button>
+</form>
+{% endblock %}

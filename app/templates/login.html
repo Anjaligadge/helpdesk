@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Sign in · Helpdesk{% endblock %}
+{% block content %}
+<div class="narrow">
+  <h1>Agent sign in</h1>
+  <p class="lead">For support agents and admins. Customers do not need to sign in: they can <a href="/">send a ticket</a> directly.</p>
+  {% if error %}<div class="alert" role="alert">{{ error }}</div>{% endif %}
+  <form method="post" action="/login" class="card">
+    <input type="hidden" name="next" value="{{ next }}">
+    <label>Username
+      <input name="username" value="{{ username }}" autocomplete="username" maxlength="50" autofocus required>
+    </label>
+    <label>Password
+      <input name="password" type="password" autocomplete="current-password" maxlength="200" required>
+    </label>
+    <button type="submit">Sign in</button>
+  </form>
+</div>
+{% endblock %}

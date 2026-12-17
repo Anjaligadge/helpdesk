@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+{% block title %}{{ ticket.number }} · Helpdesk{% endblock %}
+{% block content %}
+{% set sla = sla_of(ticket) %}
+<p><a href="/queues/{{ ticket.queue_id }}">&larr; {{ ticket.queue.name }} queue</a></p>
+<h1>{{ ticket.number }} <span class="muted" dir="auto">{{ ticket.subject }}</span></h1>
+
+<div class="two-col">
+  <section>
+    <h2>Conversation</h2>
+    {% for m in ticket.messages %}
+    <div class="card message {{ m.kind }}">
+      <div class="muted small">
+        {% if m.kind == "customer" %}{{ ticket.customer_name }}
+        {% elif m.kind == "agent" %}Support reply{% if m.author %} by {{ m.author.display_name }}{% endif %}
+        {% else %}<strong>Internal note</strong>{% if m.author %} by {{ m.author.display_name }}{% endif %} (the customer never sees this){% endif %}
+        &middot; {{ m.created_at | local_time }}
+      </div>
+      <p dir="auto" class="body">{{ m.body }}</p>
+    </div>
+    {% endfor %}
+
+    <h2>Reply to the customer</h2>
+    {% if draft %}<div class="alert info" role="status">{{ draft.note }}</div>{% endif %}
+    <form class="card" method="post" action="/tickets/{{ ticket.number }}/reply">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label>Reply
+        <textarea name="body" rows="9" maxlength="5000" dir="auto" required>{{ reply_text }}</textarea>
+        {% if errors.reply %}<span class="error">{{ errors.reply }}</span>{% endif %}
+      </label>
+      <input type="hidden" name="draft_source" value="{{ draft.source if draft else 'none' }}">
+      <div class="row">
+        <label>After sending, set the status to
+          <select name="status_after">
+            {% for v in REPLY_STATUSES %}<option value="{{ v }}" {{ "selected" if v == "pending" }}>{{ LABELS[v] }}</option>{% endfor %}
+          </select>
+          {% if errors.status_after %}<span class="error">{{ errors.status_after }}</span>{% endif %}
+        </label>
+        <div class="buttons">
+          <button type="submit" formaction="/tickets/{{ ticket.number }}/draft" formnovalidate class="secondary">Draft a reply in {{ ticket.language | label if ticket.language else "English" }}</button>
+          <button type="submit">Send reply</button>
+        </div>
+      </div>
+      <p class="muted small">Drafting replaces the text in the box. {{ "A language model writes the draft." if llm_enabled else "The draft comes from a template." }} Check the wording, then send. Sending saves the reply in the conversation; no email is sent from here.</p>
+    </form>
+
+    <h2>Internal note</h2>
+    <form class="card" method="post" action="/tickets/{{ ticket.number }}/notes">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label>Note for other agents
+        <textarea name="body" rows="3" maxlength="5000" dir="auto" required>{{ note_text }}</textarea>
+        {% if errors.note %}<span class="error">{{ errors.note }}</span>{% endif %}
+      </label>
+      <button type="submit" class="secondary">Add note</button>
+    </form>
+
+    <h2>History</h2>
+    <ul class="history">
+      {% for h in history %}
+      <li><span class="muted">{{ h.created_at | local_time }}</span> <strong>{{ h.action | replace("_", " ") }}</strong> {{ h.detail }}{% if h.user %} <span class="muted">by {{ h.user.display_name }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <aside>
+    <h2>Ticket</h2>
+    <div class="card">
+      <dl>
+        <dt>Queue</dt><dd>{{ ticket.queue.name }}</dd>
+        <dt>Status</dt><dd>{{ ticket.status | label }}</dd>
+        <dt>First reply</dt><dd><span class="sla {{ sla.state }}">{{ sla.label }}</span><br><span class="muted small">Due {{ sla.due }}</span></dd>
+        <dt>Language</dt><dd>{{ ticket.language | label }} ({{ ticket.script | label }}) {% if ticket.language_conf is not none %}<span class="muted">{{ (100 * ticket.language_conf) | round | int }}%</span>{% endif %}</dd>
+        <dt>Category</dt><dd>{{ ticket.category | label }} {% if ticket.category_conf is not none %}<span class="muted">{{ (100 * ticket.category_conf) | round | int }}%</span>{% endif %}</dd>
+        <dt>Urgency</dt><dd>{{ ticket.urgency | label }} {% if ticket.urgency_conf is not none %}<span class="muted">{{ (100 * ticket.urgency_conf) | round | int }}%</span>{% endif %}</dd>
+        <dt>Customer</dt><dd>{{ ticket.customer_name }}<br><span class="muted">{{ ticket.customer_email }}</span></dd>
+      </dl>
+    </div>
+
+    <h2>Change status</h2>
+    <form class="card" method="post" action="/tickets/{{ ticket.number }}/status">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label>Status
+        <select name="status">
+          {% for v in STATUSES %}<option value="{{ v }}" {{ "selected" if v == ticket.status }}>{{ LABELS[v] }}</option>{% endfor %}
+        </select>
+        {% if errors.status %}<span class="error">{{ errors.status }}</span>{% endif %}
+      </label>
+      <button type="submit" class="secondary">Update status</button>
+    </form>
+
+    <h2>Correct or reroute</h2>
+    {% if errors.language or errors.category or errors.urgency or errors.queue %}<div class="alert" role="alert">Please fix the highlighted fields.</div>{% endif %}
+    <form class="card" method="post" action="/tickets/{{ ticket.number }}/correct">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <p class="muted small">Fix what the system got wrong. Changes are saved in the history and used in the routing accuracy report. If you change language, category or urgency and keep the queue, the routing rules run again.</p>
+      <label>Language
+        <select name="language">
+          {% for v in LANGUAGES %}<option value="{{ v }}" {{ "selected" if v == ticket.language }}>{{ LABELS[v] }}</option>{% endfor %}
+        </select>
+        {% if errors.language %}<span class="error">{{ errors.language }}</span>{% endif %}
+      </label>
+      <label>Category
+        <select name="category">
+          {% for v in CATEGORIES %}<option value="{{ v }}" {{ "selected" if v == ticket.category }}>{{ LABELS[v] }}</option>{% endfor %}
+        </select>
+        {% if errors.category %}<span class="error">{{ errors.category }}</span>{% endif %}
+      </label>
+      <label>Urgency
+        <select name="urgency">
+          {% for v in URGENCIES %}<option value="{{ v }}" {{ "selected" if v == ticket.urgency }}>{{ LABELS[v] }}</option>{% endfor %}
+        </select>
+        {% if errors.urgency %}<span class="error">{{ errors.urgency }}</span>{% endif %}
+      </label>
+      <label>Queue
+        <select name="queue_id">
+          {% for q in queues %}<option value="{{ q.id }}" {{ "selected" if q.id == ticket.queue_id }}>{{ q.name }}</option>{% endfor %}
+        </select>
+        {% if errors.queue %}<span class="error">{{ errors.queue }}</span>{% endif %}
+      </label>
+      <button type="submit">Save changes</button>
+    </form>
+  </aside>
+</div>
+{% endblock %}
